@@ -1,0 +1,10 @@
+base_url = "https://blogs.nopcode.org/brainstorm"
+compile_sass = true
+build_search_index = false
+theme = "after-dark"
+
+[markdown]
+highlight_code = true
+
+[extra]
+# Put all your custom variables here
