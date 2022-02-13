@@ -23,7 +23,8 @@ Bé doncs intentaré postejar de forma regular els meus progressos per tal que n
 
  [1]: https://www.ac.upc.edu
  [2]: https://www.ac.upc.edu/personal/rvalls,en.html
- [3]: https://www.upc.edu/estudiants/programa_formacio/propostes.htm
+# [3]: https://www.upc.edu/estudiants/programa_formacio/propostes.htm
+ [3]: https://web.archive.org/web/20081204104645/http://www.upc.edu/estudis/beques
  [4]: https://www.upc.edu/estudiants/programa_formacio/prog_form.htm
  [5]: https://en.wikipedia.org/wiki/Pattern_matching
  [6]: https://en.wikipedia.org/wiki/SIMD
