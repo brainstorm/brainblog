@@ -1,0 +1,9 @@
+// Cloudflare deploy config: serve the output of ./build.sh as static assets (no framework autodetection).
+{
+  "name": "brainblog",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

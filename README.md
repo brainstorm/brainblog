@@ -83,7 +83,7 @@ Setup steps:
 2. Go to Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git, and pick the repo.
    - Production branch: `master`
    - Build command: `./build.sh`
-   - Build output directory: `public`
+   - Build output directory: `public` (or, if Cloudflare created a Worker: deploy command `npx wrangler deploy`, which reads `wrangler.jsonc`)
 3. In the Pages project, go to Custom domains → add `blogs.nopcode.org`. The domain is already on Cloudflare, so DNS is set up automatically.
 4. Check that the new site works, then delete the old Netlify site.
 
