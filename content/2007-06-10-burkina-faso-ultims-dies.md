@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-06-09T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-06-09T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/06/10/burkina-faso-ultims-dies/
-tags:
-- travel
-title: "Burkina Faso: \xDAltims dies"
----
++++
+title = "Burkina Faso: Últims dies"
+date = 2007-06-09T14:00:00Z
+aliases = ["2007-06-10-burkina-faso-ultims-dies/", "2007/06/10/burkina-faso-ultims-dies/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Els últims dies transcorren tranquils, la feina ja està feta i només queda recapitular i acabar de viure l'experiència. Anem a donar una volta a peu per barris de Bobo on no havia passat encara...
 

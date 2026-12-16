@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-12T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-09-12T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/13/5e-dia-mes-pushkar/
-tags:
-- travel
-title: '5e dia: Mes Pushkar'
----
++++
+title = "5e dia: Mes Pushkar"
+date = 2008-09-12T14:00:00Z
+aliases = ["2008-09-13-5e-dia-mes-pushkar/", "2008/09/13/5e-dia-mes-pushkar/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Tot just acabant de dinar conec a Tamara, una madrilena que es troba a poc mes d'una setmana d'acabar el seu viatge per la India.
 

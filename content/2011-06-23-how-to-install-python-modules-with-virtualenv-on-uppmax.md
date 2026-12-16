@@ -1,22 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-06-22T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889174
-excerpt: null
-layout: post
-modified: '2011-06-22T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2011/06/23/how-to-install-python-modules-with-virtualenv-on-uppmax/
-tags:
-- howto
-- python
-- software
-- unix
-- uppnex
-title: How to install python modules with VirtualEnv... on UPPMAX
----
++++
+title = "How to install python modules with VirtualEnv... on UPPMAX"
+date = 2011-06-22T14:00:00Z
+aliases = ["2011-06-23-how-to-install-python-modules-with-virtualenv-on-uppmax/", "2011/06/23/how-to-install-python-modules-with-virtualenv-on-uppmax/"]
+
+[taxonomies]
+tags = ["howto", "python", "software", "unix", "uppnex"]
++++
 
 # UPDATE:
 

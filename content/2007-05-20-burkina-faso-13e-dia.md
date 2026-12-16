@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-19T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890097
-excerpt: null
-layout: post
-modified: '2007-05-19T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/20/burkina-faso-13e-dia/
-tags:
-- travel
-title: "Burkina Faso: 12\xE8 dia"
----
++++
+title = "Burkina Faso: 12è dia"
+date = 2007-05-19T14:00:00Z
+aliases = ["2007-05-20-burkina-faso-13e-dia/", "2007/05/20/burkina-faso-13e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Avui és l'últim dia que estarè per Nasso i concretament a l'ESI. Així que toca acabar de lligar al màxim els temes pendents que puc acabar amb el poc temps que em queda. Xavi accepta de bon grat substituïrme en dues hores de classe que em correspondrien pel matí per tal que pugui enllestir els temes tècnics (gràcies!). Bob em va donar la clau de l'edifici on hi ha els equips, així que a primera hora vaig per feina: entro, connecto tots els aparells i engego el servidor. Al llarg del matí em dedico a instal·lar [webmin][1] per que els administradors tinguin una forma fàcil d'administrar el servidor (no els fa massa gràcia encara la línea de comandes :-P). Deixo una de les consoles del sistema llesta perque llençi un:
 

@@ -1,23 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-04-20T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888812
-excerpt: null
-layout: post
-modified: '2011-04-20T14:00:00.000000+00:00'
-openid_comments:
-- a:1:{i:0;s:4:"8654";}
-permalink: https://blogs.nopcode.org/brainstorm/2011/04/21/supervisord-one-process-to-rule-them-all/
-tags:
-- admin
-- software
-- sysadmin
-- unix
-title: 'supervisord: one process to rule them all'
----
++++
+title = "supervisord: one process to rule them all"
+date = 2011-04-20T14:00:00Z
+aliases = ["2011-04-21-supervisord-one-process-to-rule-them-all/", "2011/04/21/supervisord-one-process-to-rule-them-all/"]
+
+[taxonomies]
+tags = ["admin", "software", "sysadmin", "unix"]
++++
 
 [<img src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2011/04/supervisord-150x60.gif" alt="supervisord logo" title="supervisord" width="150" height="60" class="alignleft size-thumbnail wp-image-470" />][1]
 

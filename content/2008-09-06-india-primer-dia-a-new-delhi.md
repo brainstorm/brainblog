@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2008-09-05T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890134
-excerpt: null
-layout: post
-modified: '2008-09-05T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/06/india-primer-dia-a-new-delhi/
-tags:
-- travel
-title: 'India: Primer dia a New Delhi'
----
++++
+title = "India: Primer dia a New Delhi"
+date = 2008-09-05T14:00:00Z
+aliases = ["2008-09-06-india-primer-dia-a-new-delhi/", "2008/09/06/india-primer-dia-a-new-delhi/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Despres del kitkat blogil motivat per problemes tecnics, torno a emetre... de moment en mode BETA i sense fotos, i ja que estem posats, sense accents :) 
 

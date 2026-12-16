@@ -1,17 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-03-29T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2011-03-29T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2011/03/30/latest-opennebula-on-ubuntu-natty-while-running-maverick/
-tags:
-- howto
-- software
-title: Latest OpenNebula on Ubuntu Natty (while running Maverick)
----
++++
+title = "Latest OpenNebula on Ubuntu Natty (while running Maverick)"
+date = 2011-03-29T13:00:00Z
+aliases = ["2011-03-30-latest-opennebula-on-ubuntu-natty-while-running-maverick/", "2011/03/30/latest-opennebula-on-ubuntu-natty-while-running-maverick/"]
+
+[taxonomies]
+tags = ["howto", "software"]
++++
 
 So you cannot wait for a few days when the new ubuntu release comes out with updated [opennebula][1] packages, but you need them right **now**. What are the options ?
 

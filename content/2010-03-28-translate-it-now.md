@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-03-27T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2010-03-27T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2010/03/28/translate-it-now/
-tags:
-- inet
-title: Translate it now !
----
++++
+title = "Translate it now !"
+date = 2010-03-27T13:00:00Z
+aliases = ["2010-03-28-translate-it-now/", "2010/03/28/translate-it-now/"]
+
+[taxonomies]
+tags = ["inet"]
++++
 
 Since I do think that spoken [languages are just pipes][1] and I use them interchangeably, I've recently added a translate tool on the right column to ease readers access contents on my blog.
 

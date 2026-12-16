@@ -1,19 +1,14 @@
----
-author: brainstorm
-date: '2007-07-01T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889111
-excerpt: null
-layout: post
-modified: '2007-07-01T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/07/02/transferring-nopcodeorg-to-a-better-cheaper-place/
-tags:
-- inet
-title: Transferring nopcode.org to a <strike>better</strike> cheaper place
----
++++
+title = "Transferring nopcode.org to a <strike>better</strike> cheaper place"
+date = 2007-07-01T14:00:00Z
+aliases = ["2007-07-02-transferring-nopcodeorg-to-a-better-cheaper-place/", "2007/07/02/transferring-nopcodeorg-to-a-better-cheaper-place/"]
 
-[<img id="image90" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2007/07/gandi.thumbnail.gif" alt="Gandi logo" align='right' />][1]  
-[<img id="image89" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2007/07/dreamhost.thumbnail.png" alt="DH logo" align='right' />][2]
+[taxonomies]
+tags = ["inet"]
++++
+
+[<img id="image90" src="/brainstorm/wp-content/uploads/2007/07/gandi.thumbnail.gif" alt="Gandi logo" align='right' />][1]  
+[<img id="image89" src="/brainstorm/wp-content/uploads/2007/07/dreamhost.thumbnail.png" alt="DH logo" align='right' />][2]
 
 I've recently received an email from my (now old) registrar asking me to renew my domain name. I decided to compare with others and I found Dreamhost. This is my first registrar to registrar domain transfer and the transition has been a bit troublesome :/ Why transfer the domain to another registrar if your current one just works ok ? Answer: More "advantages" for less price... keeping my comparison table short (there are more [goodies][3] to take into account):
 

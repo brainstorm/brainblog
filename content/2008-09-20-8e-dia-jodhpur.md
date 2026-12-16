@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-19T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-09-19T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/20/8e-dia-jodhpur/
-tags:
-- travel
-title: '8e dia: Jodhpur'
----
++++
+title = "8e dia: Jodhpur"
+date = 2008-09-19T14:00:00Z
+aliases = ["2008-09-20-8e-dia-jodhpur/", "2008/09/20/8e-dia-jodhpur/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Jodhpur, la ciutat blava. Ens allotjem en una habitacio compartida (entre 3 persones) **enorme** per apenes 400 rupies per nit... no soc l'unic que se sent com un Maharaja: dos espais grans, un llit de matrimoni, un bany ben gran i vistes al magnific fort desde el balco.
 

@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2005-09-03T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-09-03T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/09/04/welcome-to-my-blog/
-tags:
-- inet
-title: Welcome to my blog !
----
++++
+title = "Welcome to my blog !"
+date = 2005-09-03T14:00:00Z
+aliases = ["2005-09-04-welcome-to-my-blog/", "2005/09/04/welcome-to-my-blog/"]
+
+[taxonomies]
+tags = ["inet"]
++++
 
 So here it is: yet another personal geekish blog :) You may be asking... why another one ? Well, I've some thoughts, projects, wishes... *interests* for short, which I'm really willing to share for too much time till now.
 

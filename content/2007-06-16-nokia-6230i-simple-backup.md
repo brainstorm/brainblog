@@ -1,19 +1,11 @@
----
-author: brainstorm
-date: '2007-06-15T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889484
-excerpt: null
-layout: post
-modified: '2007-06-15T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/06/16/nokia-6230i-simple-backup/
-tags:
-- gadgets
-- howto
-- software
-- unix
-title: Nokia 6230i simple backup
----
++++
+title = "Nokia 6230i simple backup"
+date = 2007-06-15T14:00:00Z
+aliases = ["2007-06-16-nokia-6230i-simple-backup/", "2007/06/16/nokia-6230i-simple-backup/"]
+
+[taxonomies]
+tags = ["gadgets", "howto", "software", "unix"]
++++
 
 If you're switching between providers and want to keep your addressbook and sms's, here is a simple way of doing so with [gnokii][1]:
 

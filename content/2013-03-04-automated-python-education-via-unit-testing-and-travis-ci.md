@@ -1,21 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2013-03-03T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890237
-excerpt: null
-layout: post
-modified: '2013-03-03T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2013/03/04/automated-python-education-via-unit-testing-and-travis-ci/
-tags:
-- KTH
-- university
-- unix
-- uppnex
-title: Automated Python education via unit testing and Travis-CI
----
++++
+title = "Automated Python education via unit testing and Travis-CI"
+date = 2013-03-03T13:00:00Z
+aliases = ["2013-03-04-automated-python-education-via-unit-testing-and-travis-ci/", "2013/03/04/automated-python-education-via-unit-testing-and-travis-ci/"]
+
+[taxonomies]
+tags = ["KTH", "university", "unix", "uppnex"]
++++
 
 [<img src="https://secure.gravatar.com/avatar/fa4bdc52c6751783a1bf9f7c084acea3?s=420&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-org-420.png" width="420" height="420" class />][1]
 

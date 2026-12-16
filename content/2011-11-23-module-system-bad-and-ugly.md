@@ -1,22 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-11-22T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889436
-excerpt: null
-layout: post
-modified: '2011-11-22T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2011/11/23/module-system-bad-and-ugly/
-tags:
-- software
-- sysadmin
-- university
-- unix
-- uppnex
-title: 'The "module system": The good, the bad and the ugly'
----
++++
+title = "The \"module system\": The good, the bad and the ugly"
+date = 2011-11-22T13:00:00Z
+aliases = ["2011-11-23-module-system-bad-and-ugly/", "2011/11/23/module-system-bad-and-ugly/"]
+
+[taxonomies]
+tags = ["software", "sysadmin", "university", "unix", "uppnex"]
++++
 
 Dealing with software [package management][1] can be a daunting task, even for experienced sysadmins. From the long forgotten [graft][2], going through the modern and insanely tweakable [portage][3] to the (allegedly) multiplatform [pkgsrc][4] or the very promising [xbps][5], several have tried to build an easy to use, community-driven, simple, with good dependency-handling, optimal, reliable, generic and portable packaging system.
 

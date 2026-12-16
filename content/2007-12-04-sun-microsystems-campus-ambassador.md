@@ -1,19 +1,11 @@
----
-author: brainstorm
-date: '2007-12-03T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890214
-excerpt: null
-layout: post
-modified: '2007-12-03T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/12/04/sun-microsystems-campus-ambassador/
-tags:
-- inet
-- software
-- sun.com
-- university
-title: Sun Microsystems Campus Ambassador
----
++++
+title = "Sun Microsystems Campus Ambassador"
+date = 2007-12-03T13:00:00Z
+aliases = ["2007-12-04-sun-microsystems-campus-ambassador/", "2007/12/04/sun-microsystems-campus-ambassador/"]
+
+[taxonomies]
+tags = ["inet", "software", "sun.com", "university"]
++++
 
 <a id="p97" rel="attachment" class="imagelink" href="https://blogs.nopcode.org/brainstorm/2007/12/04/sun-microsystems-campus-ambassador/sun-microsystems-logo/" title="Sun microsystems logo" align=right><img id="image97" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2007/12/sun.thumbnail.png" alt="Sun microsystems logo"  align='right' /></a>
 

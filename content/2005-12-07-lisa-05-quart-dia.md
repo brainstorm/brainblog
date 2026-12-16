@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2005-12-06T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-12-06T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/12/07/lisa-05-quart-dia/
-tags:
-- security
-- software
-- travel
-- unix
-title: 'LISA ''05: Quart dia'
----
++++
+title = "LISA '05: Quart dia"
+date = 2005-12-06T13:00:00Z
+aliases = ["2005-12-07-lisa-05-quart-dia/", "2005/12/07/lisa-05-quart-dia/"]
+
+[taxonomies]
+tags = ["security", "software", "travel", "unix"]
++++
 
 Abans d'anar a LISA, em vaig presentar voluntari per fer petits resums d'algunes de les conferències, aqui van alguns *quickies*:
 
@@ -22,7 +16,7 @@ Mentre dinàvem, al [Xavi][2] va comentar d'anar a "Ethereal and the art of debu
 Canviant de sala de l'hotel (ostres! encara no havia parlat de l'hotel... una mica "pijo" (veure foto)), vaig assistir a una xerrada sobre <acronym title="Grand Unified Logging Project"><a href="https://www.columbia.edu/acis/networks/advanced/gulp">GULP</a></acronym>, molt útil per entorns amb gran quantitat d'usuaris i servidors, permet relacionar ràpid i fàcilment logs de varis serveis (correu, dhcp, webmail, etc...) per resoldre incidències.
 
 <center>
-  <img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-sd_hotel_hall.jpg' alt='town and country resort' />
+  <img src='/brainstorm/wp-content/images/thumb-sd_hotel_hall.jpg' alt='town and country resort' />
 </center>
 
   

@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-08-24T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888940
-excerpt: null
-layout: post
-modified: '2006-08-24T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/08/25/omnibook-xe3-resetting-a-bios-password-the-hardware-way/
-tags:
-- diy
-- hardware
-- howto
-title: 'Omnibook XE3: Resetting a BIOS password the hard(ware) way'
----
++++
+title = "Omnibook XE3: Resetting a BIOS password the hard(ware) way"
+date = 2006-08-24T14:00:00Z
+aliases = ["2006-08-25-omnibook-xe3-resetting-a-bios-password-the-hardware-way/", "2006/08/25/omnibook-xe3-resetting-a-bios-password-the-hardware-way/"]
+
+[taxonomies]
+tags = ["diy", "hardware", "howto"]
++++
 
 Everything started with the following question:
 
@@ -27,13 +20,13 @@ Searching a bit deeper on forums, people were complaining about the same problem
 First, locate and remove the [smd][3] chip (excuse me for the poor quality of the picture :-/):
 
 <center>
-  <a class="imagelink" href="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/p9200372.jpg" title="Omnibook motherboard"><img id="image43" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/p9200372.thumbnail.jpg" alt="Omnibook motherboard" /></a>
+  <a class="imagelink" href="/brainstorm/wp-content/uploads/2006/08/p9200372.jpg" title="Omnibook motherboard"><img id="image43" src="/brainstorm/wp-content/uploads/2006/08/p9200372.thumbnail.jpg" alt="Omnibook motherboard" /></a>
 </center>
 
 Second, solder wires with metal legs (taken from spare resistors, for instance) to the chip to adapt it to a TE20 programmer:
 
 <center>
-  <a class="imagelink" href="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/p9200371.jpg" title="TE20 programmer with 24C16 attached"><img id="image44" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/p9200371.thumbnail.jpg" alt="TE20 programmer with 24C16 attached" /></a>
+  <a class="imagelink" href="/brainstorm/wp-content/uploads/2006/08/p9200371.jpg" title="TE20 programmer with 24C16 attached"><img id="image44" src="/brainstorm/wp-content/uploads/2006/08/p9200371.thumbnail.jpg" alt="TE20 programmer with 24C16 attached" /></a>
 </center>
 
 Third, download [icprog][4] and [configure it properly][5] (I use TE20 which is recognized as a JDM programmer, but YMMV). Now, it comes the most interesting part... figuring out where is the password from the eeprom hexdump... will it be human readable ? cyphered ? Let's see:
@@ -42,11 +35,11 @@ Third, download [icprog][4] and [configure it properly][5] (I use TE20 which is 
   </p> <table>
     <tr>
       <td>
-        <a class="imagelink" href="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/icprog_capt2.PNG" title="ICprog screenshot 2"><img id="image46" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/icprog_capt2.thumbnail.PNG" alt="ICprog screenshot 2" /></a>
+        <a class="imagelink" href="/brainstorm/wp-content/uploads/2006/08/icprog_capt2.PNG" title="ICprog screenshot 2"><img id="image46" src="/brainstorm/wp-content/uploads/2006/08/icprog_capt2.thumbnail.PNG" alt="ICprog screenshot 2" /></a>
       </td>
       
       <td>
-        <a class="imagelink" href="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/icprog_capt1.PNG" title="ICprog screenshot one"><img id="image45" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2006/08/icprog_capt1.thumbnail.PNG" alt="ICprog screenshot one" /></a>
+        <a class="imagelink" href="/brainstorm/wp-content/uploads/2006/08/icprog_capt1.PNG" title="ICprog screenshot one"><img id="image45" src="/brainstorm/wp-content/uploads/2006/08/icprog_capt1.thumbnail.PNG" alt="ICprog screenshot one" /></a>
       </td>
     </tr>
   </table>

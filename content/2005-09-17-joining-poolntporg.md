@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2005-09-16T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-09-16T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/09/17/joining-poolntporg/
-tags:
-- inet
-title: Joining pool.ntp.org
----
++++
+title = "Joining pool.ntp.org"
+date = 2005-09-16T14:00:00Z
+aliases = ["2005-09-17-joining-poolntporg/", "2005/09/17/joining-poolntporg/"]
+
+[taxonomies]
+tags = ["inet"]
++++
 
 As [pool.ntp.org][1] website states:
 

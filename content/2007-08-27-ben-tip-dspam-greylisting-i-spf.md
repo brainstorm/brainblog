@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2007-08-26T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-08-26T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/08/27/ben-tip-dspam-greylisting-i-spf/
-tags:
-- howto
-- inet
-- software
-- unix
-title: 'Ben tip d''SPAM: Greylisting i SPF'
----
++++
+title = "Ben tip d'SPAM: Greylisting i SPF"
+date = 2007-08-26T14:00:00Z
+aliases = ["2007-08-27-ben-tip-dspam-greylisting-i-spf/", "2007/08/27/ben-tip-dspam-greylisting-i-spf/"]
+
+[taxonomies]
+tags = ["howto", "inet", "software", "unix"]
++++
 
 <img id="image92" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2007/07/spam_1.thumbnail.jpg" alt="SPAM" align='right' />
 

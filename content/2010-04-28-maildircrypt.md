@@ -1,22 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-04-27T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889635
-excerpt: null
-layout: post
-modified: '2010-04-27T14:00:00.000000+00:00'
-openid_comments:
-- a:2:{i:0;s:4:"8538";i:1;s:4:"8545";}
-permalink: https://blogs.nopcode.org/brainstorm/2010/04/28/maildircrypt/
-tags:
-- security
-- sysadmin
-- unix
-title: MaildirCrypt
----
++++
+title = "MaildirCrypt"
+date = 2010-04-27T14:00:00Z
+aliases = ["2010-04-28-maildircrypt/", "2010/04/28/maildircrypt/"]
+
+[taxonomies]
+tags = ["security", "sysadmin", "unix"]
++++
 
 Just had a conversation with one good [friend][1], rambling on the possibility of having a server-side crypted Maildir INBOX.
 

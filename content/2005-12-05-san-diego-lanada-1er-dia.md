@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2005-12-04T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889765
-excerpt: null
-layout: post
-modified: '2005-12-04T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/12/05/san-diego-lanada-1er-dia/
-tags:
-- security
-- travel
-- wifi
-title: 'San Diego: L''anada & 1er dia'
----
++++
+title = "San Diego: L'anada & 1er dia"
+date = 2005-12-04T13:00:00Z
+aliases = ["2005-12-05-san-diego-lanada-1er-dia/", "2005/12/05/san-diego-lanada-1er-dia/"]
+
+[taxonomies]
+tags = ["security", "travel", "wifi"]
++++
 
 Aqui estic, un dia després d'aterrar, connectat a la wifi de [l'hostel on m'allotjo][1] a la 1 de la nit hora local (a BCN són les 10 del matí :-S). Fins ara tenia certes preocupacions respecte com m'afectaria el [jetlag][2], però la veritat és que no és pas tant terrible (tal com pinten a wikipedia, dóna l'impressió que és força pesat). La sensació que noto no és gaire diferent dels efectes de no dormir massa, per tant no ha estat pas tant traumàtic com m'esperava.
 

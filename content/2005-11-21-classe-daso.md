@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2005-11-20T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888747
-excerpt: null
-layout: post
-modified: '2005-11-20T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/11/21/classe-daso/
-tags:
-- university
-- unix
-title: Classe d'ASO
----
++++
+title = "Classe d'ASO"
+date = 2005-11-20T13:00:00Z
+aliases = ["2005-11-21-classe-daso/", "2005/11/21/classe-daso/"]
+
+[taxonomies]
+tags = ["university", "unix"]
++++
 
 Avui he donat una classe d'[ASO][1] a la facultat sobre unix i una mica de tot... he titulat la presentació "Com muntar un servidor a casa", més tard m'he adonat que no tenia pràcticament res a veure amb el contingut de la presentació. El títol "LCAC & Admin Unix: Experiències personals", potser ho descriu millor. En resum, la presentació ha acabant sent un recull d'experiències muntant el servidor de casa i treballant al LCAC.
 
@@ -23,5 +17,5 @@ Per fer la presentació he usat una classe de latex molt interessant que vaig de
 
  [1]: https://docencia.ac.upc.edu/FIB/ASO
  [2]: https://latex-beamer.sf.net
- [3]: https://blogs.nopcode.org/brainstorm/wp-content/data/aso.pdf
- [4]: https://blogs.nopcode.org/brainstorm/wp-content/data/classe_aso.tbz2
+ [3]: /brainstorm/wp-content/data/aso.pdf
+ [4]: /brainstorm/wp-content/data/classe_aso.tbz2

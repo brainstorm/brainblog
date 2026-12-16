@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-23T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-09-23T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/24/12e-dia-amritsar/
-tags:
-- travel
-title: '12e dia: Amritsar'
----
++++
+title = "12e dia: Amritsar"
+date = 2008-09-23T14:00:00Z
+aliases = ["2008-09-24-12e-dia-amritsar/", "2008/09/24/12e-dia-amritsar/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 El viatge més llarg amb diferència: 12 hores entre bus i tren en sleeper class.
 

@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-12T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890078
-excerpt: null
-layout: post
-modified: '2007-05-12T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/13/burkina-faso-5e-dia/
-tags:
-- travel
-title: "Burkina Faso: 5\xE8 dia"
----
++++
+title = "Burkina Faso: 5è dia"
+date = 2007-05-12T14:00:00Z
+aliases = ["2007-05-13-burkina-faso-5e-dia/", "2007/05/13/burkina-faso-5e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Em desperta simultàniament el telèfon de l'habitació i l'alarma programada al mobil :-S Comprovo rutinàriament signes de picades... cap ni una... de fet, no hi ha cap mosquit a l'habitació. Sembla que l'ús massiu d'espirals antimosquits fa efecte més tard del que em pensava :-S
 

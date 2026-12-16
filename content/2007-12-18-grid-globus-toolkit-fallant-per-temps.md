@@ -1,19 +1,11 @@
----
-author: brainstorm
-date: '2007-12-17T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889094
-excerpt: null
-layout: post
-modified: '2007-12-17T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/12/18/grid-globus-toolkit-fallant-per-temps/
-tags:
-- hardware
-- inet
-- software
-- university
-title: Grid (Globus Toolkit) fallant per temps
----
++++
+title = "Grid (Globus Toolkit) fallant per temps"
+date = 2007-12-17T13:00:00Z
+aliases = ["2007-12-18-grid-globus-toolkit-fallant-per-temps/", "2007/12/18/grid-globus-toolkit-fallant-per-temps/"]
+
+[taxonomies]
+tags = ["hardware", "inet", "software", "university"]
++++
 
 [<img id="image100" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2007/12/globusalliance-nourl.gif" alt="Globus Toolkit" align='right' />][1]
 

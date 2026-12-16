@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-02-24T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889296
-excerpt: null
-layout: post
-modified: '2006-02-24T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/02/25/bacula-el-dracula-dels-backups/
-tags:
-- howto
-- software
-- unix
-title: "Bacula, el dr\xE0cula dels backups :-["
----
++++
+title = "Bacula, el dràcula dels backups :-["
+date = 2006-02-24T13:00:00Z
+aliases = ["2006-02-25-bacula-el-dracula-dels-backups/", "2006/02/25/bacula-el-dracula-dels-backups/"]
+
+[taxonomies]
+tags = ["howto", "software", "unix"]
++++
 
 ![bacula logo][1]
 
@@ -181,7 +174,7 @@ FileDaemon {                          # this is me
 
 S'accepten crítiques/preguntes/idees ! ;)
 
- [1]: https://blogs.nopcode.org/brainstorm/wp-content/images/bacu_logored.jpg
+ [1]: /brainstorm/wp-content/images/bacu_logored.jpg
  [2]: https://www.bacula.org/
  [3]: https://bacula.org/?page=documentation
  [4]: https://bacula.org/dev-manual/Supported_Tape_Drives.html

@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-19T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-09-19T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/20/9e-dia-jodhpur-el-fort/
-tags:
-- travel
-title: '9e dia: Jodhpur, el fort'
----
++++
+title = "9e dia: Jodhpur, el fort"
+date = 2008-09-19T14:00:00Z
+aliases = ["2008-09-20-9e-dia-jodhpur-el-fort/", "2008/09/20/9e-dia-jodhpur-el-fort/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 "El curioso incidente del perro a medianoche" per Mark Haddon, constitueix la primera conversa matutina amb Tamara. Llibre "lindo" sobre els problemes d'un noi autista.
 

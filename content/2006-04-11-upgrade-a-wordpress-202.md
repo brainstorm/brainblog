@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2006-04-10T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2006-04-10T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/04/11/upgrade-a-wordpress-202/
-tags:
-- inet
-title: Upgrade a WordPress 2.0.2
----
++++
+title = "Upgrade a WordPress 2.0.2"
+date = 2006-04-10T14:00:00Z
+aliases = ["2006-04-11-upgrade-a-wordpress-202/", "2006/04/11/upgrade-a-wordpress-202/"]
+
+[taxonomies]
+tags = ["inet"]
++++
 
 Wow, ha estat molt més fàcil del que em pensava usant webapp-config a gentoo, esborrant la versió antiga:
 

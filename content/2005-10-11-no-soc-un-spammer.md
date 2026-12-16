@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2005-10-10T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-10-10T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/10/11/no-soc-un-spammer/
-tags:
-- inet
-title: "No s\xF3c un spammer !"
----
++++
+title = "No sóc un spammer !"
+date = 2005-10-10T14:00:00Z
+aliases = ["2005-10-11-no-soc-un-spammer/", "2005/10/11/no-soc-un-spammer/"]
+
+[taxonomies]
+tags = ["inet"]
++++
 
 Tal com [comentava][1] fa un mes, estic en el procés de de-llistarme de les principals llistes d'spam. Doncs bé, primer vaig demanar per segon cop a auna que em canviessin el registre PTR ja que el primer cop, només van fer el canvi en un dels seus servidors... abans del canvi definitiu els servidors responien així:
 

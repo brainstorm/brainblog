@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-08-15T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888866
-excerpt: null
-layout: post
-modified: '2006-08-15T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/08/16/exprimint-la-cpu-amb-simd/
-tags:
-- bio
-- software
-- university
-title: Exprimint la CPU amb SIMD
----
++++
+title = "Exprimint la CPU amb SIMD"
+date = 2006-08-15T14:00:00Z
+aliases = ["2006-08-16-exprimint-la-cpu-amb-simd/", "2006/08/16/exprimint-la-cpu-amb-simd/"]
+
+[taxonomies]
+tags = ["bio", "software", "university"]
++++
 
 Fa un temps vaig [comentar][1] que parlaria més o menys regularment de BioDAC... bé, el cert és que durant el curs ja he anat prou atabalat i no m'hi he pogut dedicar tot el que voldria, però ara sí :) 
 

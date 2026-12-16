@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2005-09-09T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-09-09T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/09/10/registre-ptr-dauna/
-tags:
-- inet
-title: Registre PTR d'Auna
----
++++
+title = "Registre PTR d'Auna"
+date = 2005-09-09T14:00:00Z
+aliases = ["2005-09-10-registre-ptr-dauna/", "2005/09/10/registre-ptr-dauna/"]
+
+[taxonomies]
+tags = ["inet"]
++++
 
 Després de més d'un mes de mails i faxos enviats a "Gestión de dominios de Auna TLC", per fí he aconseguit que el meu actual ISP, canvii el registre [PTR][1] dels seus servidors DNS.
 

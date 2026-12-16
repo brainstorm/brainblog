@@ -1,24 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-comments: true
-date: '2014-02-03T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889967
-excerpt: null
-layout: post
-modified: '2014-02-03T13:00:00.000000+00:00'
-openid_comments:
-- a:1:{i:0;i:12988;}
-permalink: https://blogs.nopcode.org/brainstorm/2014/02/04/owncloud-irods-a-small-step-towards-popularizing-scientific-data-sharing/
-sharing: true
-tags:
-- owncloud
-- science
-- uppnex
-title: 'OwnCloud + iRODS: a small step towards popularizing scientific data sharing?'
----
++++
+title = "OwnCloud + iRODS: a small step towards popularizing scientific data sharing?"
+date = 2014-02-03T13:00:00Z
+aliases = ["2014-02-04-owncloud-irods-a-small-step-towards-popularizing-scientific-data-sharing/", "2014/02/04/owncloud-irods-a-small-step-towards-popularizing-scientific-data-sharing/"]
+
+[taxonomies]
+tags = ["owncloud", "science", "uppnex"]
++++
 
 <center>
   <a href="https://www.irods.org/"><img src="https://zeeshanali.com/wp-content/uploads/2013/11/iRODS-logo.jpg" width="300" height="120" alt="iRODS logo" class="aligncenter" /></a>

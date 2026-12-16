@@ -1,19 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-09-20T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2010-09-20T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2010/09/21/all-your-gdocs-are-belong-to-you/
-tags:
-- admin
-- inet
-- software
-- unix
-title: All your gdocs are belong to you
----
++++
+title = "All your gdocs are belong to you"
+date = 2010-09-20T14:00:00Z
+aliases = ["2010-09-21-all-your-gdocs-are-belong-to-you/", "2010/09/21/all-your-gdocs-are-belong-to-you/"]
+
+[taxonomies]
+tags = ["admin", "inet", "software", "unix"]
++++
 
 ![Google CL (command line)][1]
 

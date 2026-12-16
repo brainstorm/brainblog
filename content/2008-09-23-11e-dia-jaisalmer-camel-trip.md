@@ -1,18 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-22T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888600
-excerpt: null
-layout: post
-modified: '2008-09-22T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/23/11e-dia-jaisalmer-camel-trip/
-tags:
-- travel
-title: '11e dia: Jaisalmer camel trip'
----
++++
+title = "11e dia: Jaisalmer camel trip"
+date = 2008-09-22T14:00:00Z
+aliases = ["2008-09-23-11e-dia-jaisalmer-camel-trip/", "2008/09/23/11e-dia-jaisalmer-camel-trip/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 80 rupies per un petit chal comprat al fort...  
 ...protegir-se be del sol del desert, no te preu ;P

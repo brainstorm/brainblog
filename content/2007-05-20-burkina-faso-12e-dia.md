@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-05-19T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-05-19T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/20/burkina-faso-12e-dia/
-tags:
-- travel
-title: "Burkina Faso: 11\xE8 dia"
----
++++
+title = "Burkina Faso: 11è dia"
+date = 2007-05-19T14:00:00Z
+aliases = ["2007-05-20-burkina-faso-12e-dia/", "2007/05/20/burkina-faso-12e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Avui és festa (religiosa) a Burkina. Tal com varem quedar amb Athanase, després d'esmorçar ens trobem amb les bicicletes esperant-nos a l'entrada. En Xavi em desvela la notícia del dia: no tènen frens ! Bé, sí en tènen però només estan per fer-hi bonic... així doncs haurem de tirar de sola de sabata per a frenar. En Xavi ja ha procurat fer una proba preliminar i sembla que algunes normes de trànsit no s'apliquen, així que junt amb la manca de frens haurem d'estar força atents.
 

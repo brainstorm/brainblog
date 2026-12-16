@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2005-11-14T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888682
-excerpt: null
-layout: post
-modified: '2005-11-14T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/11/15/asus-w5a-bluetooth-patch-per-el-kernel-2614/
-tags:
-- software
-- unix
-title: Asus W5A bluetooth patch per el kernel 2.6.14
----
++++
+title = "Asus W5A bluetooth patch per el kernel 2.6.14"
+date = 2005-11-14T13:00:00Z
+aliases = ["2005-11-15-asus-w5a-bluetooth-patch-per-el-kernel-2614/", "2005/11/15/asus-w5a-bluetooth-patch-per-el-kernel-2614/"]
+
+[taxonomies]
+tags = ["software", "unix"]
++++
 
 Recentment he conseguit fer anar el suport bluetooth del meu portàtil adaptant un [patch fet per el kernel 2.6.13][1] al 2.6.14. No he hagut de canviar massa coses, però si no voleu perdre una estona arreglant els rejects del patch original, aqui teniu el [meu per el 2.6.14][2] ;) 
 
@@ -57,4 +51,4 @@ Si tot ha anat bé l'últim echo encendrà la llum del bluetooth. Podeu fer els 
 He escrit un mail als developers, aviam si en la próxima release del kernel no ens hem de barallar amb els canvis :-/
 
  [1]: https://www.sk-tech.net/support/asus_w5a.html
- [2]: https://blogs.nopcode.org/brainstorm/wp-content/data/asus_acpi_w5a.patch
+ [2]: /brainstorm/wp-content/data/asus_acpi_w5a.patch

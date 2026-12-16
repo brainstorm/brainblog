@@ -1,23 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2013-05-19T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890289
-excerpt: null
-layout: post
-modified: '2013-05-19T14:00:00.000000+00:00'
-openid_comments:
-- a:1:{i:0;i:11458;}
-permalink: https://blogs.nopcode.org/brainstorm/2013/05/20/pragmatic-python-versioning-via-setuptools-and-git-tags/
-tags:
-- howto
-- python
-- software
-- uppnex
-title: Pragmatic Python versioning via setuptools and git tags
----
++++
+title = "Pragmatic Python versioning via setuptools and git tags"
+date = 2013-05-19T14:00:00Z
+aliases = ["2013-05-20-pragmatic-python-versioning-via-setuptools-and-git-tags/", "2013/05/20/pragmatic-python-versioning-via-setuptools-and-git-tags/"]
+
+[taxonomies]
+tags = ["howto", "python", "software", "uppnex"]
++++
 
 Some <acronym title="Python Enhancement Proposal">PEP</acronym>&#8216;s have [revolved][1] [around][2] the problem of software versioning and [dependency tracking][3].
 

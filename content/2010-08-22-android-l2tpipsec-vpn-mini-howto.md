@@ -1,29 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-08-21T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889687
-excerpt: null
-layout: post
-modified: '2010-08-21T14:00:00.000000+00:00'
-openid_comments:
-- a:2:{i:0;s:4:"8557";i:1;s:4:"8558";}
-permalink: https://blogs.nopcode.org/brainstorm/2010/08/22/android-l2tpipsec-vpn-mini-howto/
-tags:
-- admin
-- android
-- gadgets
-- howto
-- ipsec
-- l2tp
-- security
-- software
-- sysadmin
-- unix
-title: Android L2TP/IPSec VPN mini-howto
----
++++
+title = "Android L2TP/IPSec VPN mini-howto"
+date = 2010-08-21T14:00:00Z
+aliases = ["2010-08-22-android-l2tpipsec-vpn-mini-howto/", "2010/08/22/android-l2tpipsec-vpn-mini-howto/"]
+
+[taxonomies]
+tags = ["admin", "android", "gadgets", "howto", "ipsec", "l2tp", "security", "software", "sysadmin", "unix"]
++++
 
 ![][1]
 

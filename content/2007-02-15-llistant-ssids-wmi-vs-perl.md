@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-02-14T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-02-14T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/02/15/llistant-ssids-wmi-vs-perl/
-tags:
-- software
-- unix
-- wifi
-title: 'Llistant SSID''s: WMI vs Perl'
----
++++
+title = "Llistant SSID's: WMI vs Perl"
+date = 2007-02-14T13:00:00Z
+aliases = ["2007-02-15-llistant-ssids-wmi-vs-perl/", "2007/02/15/llistant-ssids-wmi-vs-perl/"]
+
+[taxonomies]
+tags = ["software", "unix", "wifi"]
++++
 
 Part de la feina que havia de fer al 3GSM consistia en escanejar les xarxes inalàmbriques que hi havia en rang (podien arribar fins les 300 sense moure's massa). De totes aquestes xarxes calia veure quines eren legítimes i quines s'havien muntat sense permís exprés de l'organització.
 

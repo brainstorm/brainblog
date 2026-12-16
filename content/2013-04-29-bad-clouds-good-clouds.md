@@ -1,20 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2013-04-28T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2013-04-28T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2013/04/29/bad-clouds-good-clouds/
-tags:
-- cloud
-- software
-- university
-- uppnex
-- virtualization
-title: Bad clouds, good clouds
----
++++
+title = "Bad clouds, good clouds"
+date = 2013-04-28T14:00:00Z
+aliases = ["2013-04-29-bad-clouds-good-clouds/", "2013/04/29/bad-clouds-good-clouds/"]
+
+[taxonomies]
+tags = ["cloud", "software", "university", "uppnex", "virtualization"]
++++
 
 This is an on-demand blog post, none of the actors are real institutions nor people, anything resembling real life might be pure coincidence :) 
 

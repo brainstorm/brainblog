@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2006-08-15T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2006-08-15T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/08/16/marxo-a-roma/
-tags:
-- travel
-title: Marxo a Roma
----
++++
+title = "Marxo a Roma"
+date = 2006-08-15T14:00:00Z
+aliases = ["2006-08-16-marxo-a-roma/", "2006/08/16/marxo-a-roma/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Del 16 al 21 faig un viatge amb amics a [Roma][1], a culturitzar-se una mica i veure món :) En fi, només volia dir que disfruteu les vacances els que em llegiu... si es que encara hi ha algú que ho fa ;-P
 

@@ -1,20 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-03-18T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890163
-excerpt: null
-layout: post
-modified: '2010-03-18T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2010/03/19/bioengineering-igem-and-biobricks/
-tags:
-- bio
-- diy
-- KTH
-title: 'BioEngineering: iGEM and BioBricks'
----
++++
+title = "BioEngineering: iGEM and BioBricks"
+date = 2010-03-18T13:00:00Z
+aliases = ["2010-03-19-bioengineering-igem-and-biobricks/", "2010/03/19/bioengineering-igem-and-biobricks/"]
+
+[taxonomies]
+tags = ["bio", "diy", "KTH"]
++++
 
 [<img src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2010/03/iGEM\_basic\_Logo-150x150.png" alt="igem\_logo" title="iGEM\_basic_Logo" width="150" height="150" class="alignright size-thumbnail wp-image-307" align=right />][1]
 

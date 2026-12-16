@@ -1,19 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-02-23T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2011-02-23T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2011/02/24/firefox-starta-inte-titta-pa-e-legitimation-och-64-bit-stod/
-tags:
-- howto
-- inet
-- software
-- unix
-title: "Firefox starta inte: Titta på e-legitimation och 64-bit stöd"
----
++++
+title = "Firefox starta inte: Titta på e-legitimation och 64-bit stöd"
+date = 2011-02-23T13:00:00Z
+aliases = ["2011-02-24-firefox-starta-inte-titta-pa-e-legitimation-och-64-bit-stod/", "2011/02/24/firefox-starta-inte-titta-pa-e-legitimation-och-64-bit-stod/"]
+
+[taxonomies]
+tags = ["howto", "inet", "software", "unix"]
++++
 
 Så din webbläsaren funkar inte en dag, vad kan jag gjörde ? Kör GDB med firefox !
 

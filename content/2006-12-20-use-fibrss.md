@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-12-19T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888498
-excerpt: null
-layout: post
-modified: '2006-12-19T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/12/20/use-fibrss/
-tags:
-- inet
-- university
-- unix
-title: use FIB::RSS;
----
++++
+title = "use FIB::RSS;"
+date = 2006-12-19T13:00:00Z
+aliases = ["2006-12-20-use-fibrss/", "2006/12/20/use-fibrss/"]
+
+[taxonomies]
+tags = ["inet", "university", "unix"]
++++
 
 En el post anterior comentava alguns mòduls que ens poden fer la vida més fàcil si volem extreure dades d'una web de forma automàtica. Em vaig oblidar però de mencionar l'extensió del firefox [LiveHttpHeaders][1], sant grial de l'spidering que vaig descobrir gràcies a l'[esteve][2]. Si resulta que la pàgina només carrega amb explorer, podeu provar sort amb [IEHttpHeaders][3] o [Fiddler][4].
 

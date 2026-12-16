@@ -1,17 +1,12 @@
----
-author: brainstorm
-comments: true
-date: '2014-08-24T14:00:00.000000+00:00'
-excerpt: Organizing a hackathon for neuroinformatics.
-layout: post
-modified: '2014-08-24T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2014/08/27/incf-leiden-hackathon-outcomes/
-tags:
-- hackathon
-- incf
-- code
-title: INCF Leiden Hackathon
----
++++
+title = "INCF Leiden Hackathon"
+date = 2014-08-24T14:00:00Z
+description = "Organizing a hackathon for neuroinformatics."
+aliases = ["2014-08-25-incf-leiden-hackathon-outcomes/", "2014/08/27/incf-leiden-hackathon-outcomes/"]
+
+[taxonomies]
+tags = ["hackathon", "incf", "code"]
++++
 
 I am at the [INCF][1] [neuroinformatics congress][2] in Leiden and I am co-organizing
 an [in-congress hackathon][3]. An [Etherpad][4] is used to **announce and coordinate

@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2008-09-06T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889620
-excerpt: null
-layout: post
-modified: '2008-09-06T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/07/india-3er-dia-jaipur/
-tags:
-- travel
-title: 'India: 3er dia, Jaipur'
----
++++
+title = "India: 3er dia, Jaipur"
+date = 2008-09-06T14:00:00Z
+aliases = ["2008-09-07-india-3er-dia-jaipur/", "2008/09/07/india-3er-dia-jaipur/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Tot just sortir del tren, se m'acosten rapidament un grup de 6 indis joves:
 

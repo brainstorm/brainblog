@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2006-10-07T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2006-10-07T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/10/08/youtermcom-stream-your-terminal/
-tags:
-- inet
-- software
-- unix
-title: 'YouTerm.com: Stream your terminal !'
----
++++
+title = "YouTerm.com: Stream your terminal !"
+date = 2006-10-07T14:00:00Z
+aliases = ["2006-10-08-youtermcom-stream-your-terminal/", "2006/10/08/youtermcom-stream-your-terminal/"]
+
+[taxonomies]
+tags = ["inet", "software", "unix"]
++++
 
 Es va començar a filtrar ahir per llistes de correu de [bcn-pm][1] i a [meneame.net][2]... idea original del omnipresent mestre UNIX [pancake][3], es tracta d'una volta de rosca més al YouTube als que tots estem acostumats però aquest cop en 80&#215;25 de tota la vida.
 

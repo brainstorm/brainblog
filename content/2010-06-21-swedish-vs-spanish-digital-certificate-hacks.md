@@ -1,17 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-06-20T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2010-06-20T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2010/06/21/swedish-vs-spanish-digital-certificate-hacks/
-tags:
-- admin
-- security
-title: Swedish vs Spanish digital certificate hacks
----
++++
+title = "Swedish vs Spanish digital certificate hacks"
+date = 2010-06-20T14:00:00Z
+aliases = ["2010-06-21-swedish-vs-spanish-digital-certificate-hacks/", "2010/06/21/swedish-vs-spanish-digital-certificate-hacks/"]
+
+[taxonomies]
+tags = ["admin", "security"]
++++
 
 In one single day I had to deal with two nasty tricks to get the following [e-administration][1] to work properly:
 

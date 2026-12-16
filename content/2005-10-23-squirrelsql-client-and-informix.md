@@ -1,20 +1,11 @@
----
-author: brainstorm
-date: '2005-10-22T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888357
-excerpt: null
-layout: post
-modified: '2005-10-22T14:00:00.000000+00:00'
-openid_comments:
-- a:1:{i:0;i:11387;}
-permalink: https://blogs.nopcode.org/brainstorm/2005/10/23/squirrelsql-client-and-informix/
-tags:
-- software
-- university
-- unix
-title: SquirrelSQL Client and Informix
----
++++
+title = "SquirrelSQL Client and Informix"
+date = 2005-10-22T14:00:00Z
+aliases = ["2005-10-23-squirrelsql-client-and-informix/", "2005/10/23/squirrelsql-client-and-informix/"]
+
+[taxonomies]
+tags = ["software", "university", "unix"]
++++
 
 I'm doing a [database][1] course in my [faculty][2]. First of all, I must say that I and some of my friends disagree on the <acronym title="DataBase Management System"><a href="https://en.wikipedia.org/wiki/DBMS">DBMS</a></acronym> software our teachers use to introduce SQL and common database features. They use [Informix][3], IMHO, a somewhat deprecated, creepy and [privative][4] DBMS. But the purpose of this post is not about complaining, instead, I'll show the features of an impressive opensource cross-platform interactive SQL client I've discovered recently ([squirrel-sql client][5]) and a quick "for dummies" guide to connect to a remote Informix database server (in this particular case, my university DBMS):
 

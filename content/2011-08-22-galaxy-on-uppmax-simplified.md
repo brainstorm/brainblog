@@ -1,23 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-08-21T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889757
-excerpt: null
-layout: post
-modified: '2011-08-21T14:00:00.000000+00:00'
-openid_comments:
-- a:3:{i:0;s:4:"8999";i:1;s:4:"9000";i:2;s:4:"9001";}
-permalink: https://blogs.nopcode.org/brainstorm/2011/08/22/galaxy-on-uppmax-simplified/
-tags:
-- bio
-- python
-- software
-- uppnex
-title: Galaxy on UPPMAX, simplified
----
++++
+title = "Galaxy on UPPMAX, simplified"
+date = 2011-08-21T14:00:00Z
+aliases = ["2011-08-22-galaxy-on-uppmax-simplified/", "2011/08/22/galaxy-on-uppmax-simplified/"]
+
+[taxonomies]
+tags = ["bio", "python", "software", "uppnex"]
++++
 
 This post is intended to be shortened over time, eventually becoming an automated procedure... a wiki-post from [dahlo's magic][1] until upstream patches settle down. All commands are issued on the cluster, unless otherwise stated.
 

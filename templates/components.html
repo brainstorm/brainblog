@@ -1,0 +1,20 @@
+{# Embeds usable from posts, eg: {{ <youtube id="dQw4w9WgXcQ" /> }} #}
+
+{% component youtube(id: string, start: string = "") %}
+<div class="embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/{{ id }}{% if start %}?start={{ start }}{% endif %}"
+          title="YouTube video" loading="lazy" allowfullscreen></iframe>
+</div>
+{% endcomponent youtube %}
+
+{% component gist(url: string, file: string = "") %}
+<div class="gist-embed">
+  <script src="{{ url }}.js{% if file %}?file={{ file }}{% endif %}"></script>
+  <noscript><a href="{{ url }}">{{ url }}</a></noscript>
+</div>
+{% endcomponent gist %}
+
+{% component tweet(url: string) %}
+<blockquote class="twitter-tweet"><a href="{{ url }}">{{ url }}</a></blockquote>
+<script async src="https://platform.twitter.com/widgets.js"></script>
+{% endcomponent tweet %}

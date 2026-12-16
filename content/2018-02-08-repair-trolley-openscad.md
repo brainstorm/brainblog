@@ -1,14 +1,12 @@
----
-author: brainstorm
-date: '2018-02-07T13:00:00.000000+00:00'
-excerpt: A repair you can print by just writing less than 50 lines of OpenSCAD code
-layout: post
-modified: '2018-02-07T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2018/02/08/recycling-trolley-with-code
-tags:
-- repair
-title: Recycling a trolley with code
----
++++
+title = "Recycling a trolley with code"
+date = 2018-02-07T13:00:00Z
+description = "A repair you can print by just writing less than 50 lines of OpenSCAD code"
+aliases = ["2018-02-08-repair-trolley-openscad/", "2018/02/08/recycling-trolley-with-code/"]
+
+[taxonomies]
+tags = ["repair"]
++++
 
 So I have to relocate to Australia and my small, beaten trolley (as in 3 out of 4 wheels left) will not cut it. What options do I have?
 
@@ -46,7 +44,7 @@ I only have an old ruler and my computer. Will I be able to fix this?
 
 I recommend keeping your screen split in two, one half with [this fantastic OpenSCAD cheatsheet][openscad_cheatsheet] and the other half with my favourite code editor:
 
-{{< gist brainstorm d47c9ba67d99a8c2ed6bf14ab823e6db >}}
+{{ <gist url="https://gist.github.com/brainstorm/d47c9ba67d99a8c2ed6bf14ab823e6db" /> }}
 
 
 I use the detached [OpenSCAD][openscad] viewer with the external editor option and a VSCode-OpenSCAD plugin for the syntax highlighting.
@@ -82,7 +80,8 @@ Happy hacking!
 
 I really wish websites still used [RSS][RSS] nowadays, but luckily there are bridge services like [feed43][feed43] which still keep [the good flames alive][aaron_swartz]. With a pretty simple "Global Search Pattern" on that site pointing to [freecycle][freecycle]:
 
-{{< highlight html >}}
+{% raw %}
+```html
 <br /> {%}<br />
 {%}
 <td>{*}
@@ -90,7 +89,8 @@ I really wish websites still used [RSS][RSS] nowadays, but luckily there are bri
 {%}{*}
 <br /> <p class='textCenter'>{*}
 <a href='{%}'>{*}
-{{< /highlight >}}
+```
+{% endraw %}
 
 One can fetch [interesting reusable items][feed43_rss_freecycle] and [IFTTT it away][ifttt_rss_twitter] on [on twitter][freecycle_melbourne] as they happen.
 

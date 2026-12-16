@@ -1,22 +1,14 @@
----
-author: brainstorm
-date: '2005-11-04T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888418
-excerpt: null
-layout: post
-modified: '2005-11-04T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/11/05/accepted-on-usenix-lisa-2k5/
-tags:
-- inet
-- security
-- travel
-- unix
-title: Accepted on Usenix LISA 2k5 !
----
++++
+title = "Accepted on Usenix LISA 2k5 !"
+date = 2005-11-04T13:00:00Z
+aliases = ["2005-11-05-accepted-on-usenix-lisa-2k5/", "2005/11/05/accepted-on-usenix-lisa-2k5/"]
+
+[taxonomies]
+tags = ["inet", "security", "travel", "unix"]
++++
 
 <center>
-  <a href="https://www.usenix.org/events/lisa05/"><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/lisa05_750_96.jpg' alt='lisa banner' /></a>
+  <a href="https://www.usenix.org/events/lisa05/"><img src='/brainstorm/wp-content/images/lisa05_750_96.jpg' alt='lisa banner' /></a>
 </center>
 
 Yesss ! After writing a pretty long email explaining my interests, projects, work, etc... Me and my colleague Xavier, have received an email from Tara Mulligan, Scholastic Programs Manager:

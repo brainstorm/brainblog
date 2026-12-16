@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2007-05-06T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889070
-excerpt: null
-layout: post
-modified: '2007-05-06T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/07/marxo-cap-a-burkina-faso/
-tags:
-- travel
-- university
-title: Marxo cap a... Burkina Faso
----
++++
+title = "Marxo cap a... Burkina Faso"
+date = 2007-05-06T14:00:00Z
+aliases = ["2007-05-07-marxo-cap-a-burkina-faso/", "2007/05/07/marxo-cap-a-burkina-faso/"]
+
+[taxonomies]
+tags = ["travel", "university"]
++++
 
 La de coses que m'han passat desde el meu últim post... entre les més destacades estarien:
 

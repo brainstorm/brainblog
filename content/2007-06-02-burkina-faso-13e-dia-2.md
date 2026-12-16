@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-06-01T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-06-01T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/06/02/burkina-faso-13e-dia-2/
-tags:
-- travel
-title: "Burkina Faso: 13\xE8 dia"
----
++++
+title = "Burkina Faso: 13è dia"
+date = 2007-06-01T14:00:00Z
+aliases = ["2007-06-02-burkina-faso-13e-dia-2/", "2007/06/02/burkina-faso-13e-dia-2/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Avui en Xavi marxa cap a Ouagadougou per agafar el seu vol de tornada a Barcelona. Aprofitem per acabar d'entendre'ns amb Athanase sobre la meva tornada i ens acomiadem. D'aqui unes poques hores arribarà en Raimon i aprofito els moments de calma per escriure una bona estona.
 

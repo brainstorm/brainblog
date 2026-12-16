@@ -1,17 +1,13 @@
----
-author: brainstorm
-date: '2007-02-16T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-02-16T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/02/17/taking-care-of-your-bicycle-spoke-wrench/
-tags:
-- diy
-- hardware
-title: 'Taking care of your bicycle: Spoke wrench'
----
++++
+title = "Taking care of your bicycle: Spoke wrench"
+date = 2007-02-16T13:00:00Z
+aliases = ["2007-02-17-taking-care-of-your-bicycle-spoke-wrench/", "2007/02/17/taking-care-of-your-bicycle-spoke-wrench/"]
 
-<img id="image67" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2007/02/wheel_spokes.thumbnail.jpg" alt="Wheel spokes" align="right" />
+[taxonomies]
+tags = ["diy", "hardware"]
++++
+
+<img id="image67" src="/brainstorm/wp-content/uploads/2007/02/wheel_spokes.thumbnail.jpg" alt="Wheel spokes" align="right" />
 
 I regularly use my many years old mountain bike to go everywhere in Barcelona. A bike is an extremely cheap, fun and addictive vehicle. At least [one friend][1] followed my advice and his bike is nowadays his preferred choice when he has to go somewhere in the city... so give it a try if you can, I'm pretty sure that you'll not get disappointed :) 
 

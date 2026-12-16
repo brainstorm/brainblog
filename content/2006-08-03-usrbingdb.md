@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-08-02T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889822
-excerpt: null
-layout: post
-modified: '2006-08-02T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/08/03/usrbingdb/
-tags:
-- bio
-- software
-- university
-title: 'usr-bin-gdb'
----
++++
+title = "usr-bin-gdb"
+date = 2006-08-02T14:00:00Z
+aliases = ["2006-08-03-usrbingdb/", "2006/08/03/usrbingdb/"]
+
+[taxonomies]
+tags = ["bio", "software", "university"]
++++
 
 No s'ha de posar pas un sh-bang per automatitzar una sessió de debugging repetitiva amb gdb, però el títol m'ha semblat encertat :P Tot i això gdb s'ho empassa, si ho voleu posar, és totalment inofensiu ;) 
 

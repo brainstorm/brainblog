@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2008-08-24T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-08-24T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/08/25/article-forensics/
-tags:
-- unix
-title: Article forensics
----
++++
+title = "Article forensics"
+date = 2008-08-24T14:00:00Z
+aliases = ["2008-08-25-article-forensics/", "2008/08/25/article-forensics/"]
+
+[taxonomies]
+tags = ["unix"]
++++
 
 [<img src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2008/08/linux_06-2006_es.jpg" alt="" title="linux_06-2006_es" width="120" height="173" class="alignright size-medium wp-image-134" />][1]
 
@@ -19,4 +16,4 @@ Espero que no sigui l'últim... tic en ello elaborant la "seqüela" ;P Serà d'u
 S'accepten crítiques/comentaris ! :)
 
  [1]: https://www.lpmagazine.org/prt/view/pag-prin/issue/844.html
- [2]: https://blogs.nopcode.org/brainstorm/wp-content/uploads/2008/08/forense.pdf
+ [2]: /brainstorm/wp-content/uploads/2008/08/forense.pdf

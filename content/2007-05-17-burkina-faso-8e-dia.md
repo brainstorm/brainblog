@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-16T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889378
-excerpt: null
-layout: post
-modified: '2007-05-16T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/17/burkina-faso-8e-dia/
-tags:
-- travel
-title: "Burkina Faso: 8\xE8 dia"
----
++++
+title = "Burkina Faso: 8è dia"
+date = 2007-05-16T14:00:00Z
+aliases = ["2007-05-17-burkina-faso-8e-dia/", "2007/05/17/burkina-faso-8e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Tal com em va comentar en Dani, la <strike>pudor</strike> olor a espiral matamosquits persisteix a tota l'habitació i roba... Tot i això, no és suficient per dissuadir els mosquits: l'esport matutí continúa sent el de matar-ne tants com pugui, ja sigui sortint de la xarxa antimosquits, com a la dutxa, rentant les dents, etc... mai descansen aquestes bèsties :-S
 

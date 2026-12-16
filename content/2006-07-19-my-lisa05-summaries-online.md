@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2006-07-18T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2006-07-18T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/07/19/my-lisa05-summaries-online/
-tags:
-- inet
-- travel
-- university
-title: My LISA'05 summaries online
----
++++
+title = "My LISA'05 summaries online"
+date = 2006-07-18T14:00:00Z
+aliases = ["2006-07-19-my-lisa05-summaries-online/", "2006/07/19/my-lisa05-summaries-online/"]
+
+[taxonomies]
+tags = ["inet", "travel", "university"]
++++
 
 By accident I've found my past [summarized conferences][1]... I've never been notified that they were actually published on [;login: magazine][2] :-!
 

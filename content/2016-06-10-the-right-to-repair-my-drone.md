@@ -1,23 +1,18 @@
----
-author: brainstorm
-date: '2016-06-09T14:00:00.000000+00:00'
-excerpt: How I bypassed a software glich on my drone which prevented motors to spin
-layout: post
-modified: '2016-06-09T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2016/06/10/the-right-to-repair-my-drone
-tags:
-- education
-- reversing
-- code
-- microcontrollers
-title: The right to repair my drone
----
++++
+title = "The right to repair my drone"
+date = 2016-06-09T14:00:00Z
+description = "How I bypassed a software glich on my drone which prevented motors to spin"
+aliases = ["2016-06-10-the-right-to-repair-my-drone/", "2016/06/10/the-right-to-repair-my-drone/"]
+
+[taxonomies]
+tags = ["education", "reversing", "code", "microcontrollers"]
++++
 
 ## Should electronics be repairable?
 
 The question seems to ask for a resounding "of course" in my mind, but today I woke up to the following video by [Louis Rossman](https://www.youtube.com/user/rossmanngroup) about the [right to repair](https://ifixit.org/right) bill and how legislators [are trying to counter trade secret lobbyists](https://www.techdirt.com/articles/20150322/15203730402/new-york-legislators-seeking-right-to-repair-law-electronic-devices.shtml). If you care about your right to repair your electronics, either by you or a professional, take some time to hear what Louis has to say as a talented independent electronics repairman:
 
-{{<youtube 4eyidi2HaMY>}}
+{{ <youtube id="4eyidi2HaMY" /> }}
 
 Rossmann mentions **how stupid it would be to not be able to repair your own electronics** and share how you did so with the rest of the world as he does with Apple products. That thought resonated with me, specially when I decided to look into my faulty drone as a hobby repair recently.
 
@@ -27,7 +22,7 @@ So if you don't care much about that bill and you are a tech geek like me, take 
 
 A couple of years ago I was showing my drone to a friend when **it started to wobble mid-air and crashed**. I could not get to fly it again, nothing seemed wrong with the motors or anything. When re-connecting the battery, all propellers twitched (initialization sequence) except one:
 
-{{<youtube XUOupummdVU>}}
+{{ <youtube id="XUOupummdVU" /> }}
 
 How annoying is that? Everything seems to work except one (upon visual inspection) **undamaged** motor? **Why?**
 
@@ -58,7 +53,7 @@ I performed the off/on cycle by reconnecting the battery several times, no luck.
 
 At this point, **all the manufacturer tells you is to buy a completely new motor, worth almost $50** plus shipping:
 
-![Drone motor cost](https://blogs.nopcode.org/brainstorm/images/2016/06/motor_pricing.png)
+![Drone motor cost](/brainstorm/images/2016/06/motor_pricing.png)
 
 But I insist, nothing seems wrong with the motor itself, neither the few [DMC3021LSD MOSFETs that are around the motor](https://www.datasheetarchive.com/dl/Datasheets-SW8/DSASW00156661.pdf) board, so it clearly seems like a software issue... with the [**Atmega8A microcontroller**](https://www.atmel.com/Images/Atmel-8159-8-bit-AVR-microcontroller-ATmega8A_summary.pdf) present in **each of the 4 motor boards**... the microcontroller datasheet states that they **should work for 20 years and withstand 100.000 programming cycles**. I definitely did not use it neither for that long nor that many times, so it got me curious: what if [I could just fix it myself](https://repair.org/) **while I still have the right to?**
 
@@ -70,7 +65,7 @@ Not me.
 
 First, before reaching to the screwdriver, let's learn a bit about how that gadget is built by **not** opening it until it's necessary via [FCCID.io](https://fccid.io/RKXMYKONOS). There's a great block diagram which details all its ins an outs:
 
-![Drone block diagram from FCCID.io](https://blogs.nopcode.org/brainstorm/images/2016/06/drone_diagram.png)
+![Drone block diagram from FCCID.io](/brainstorm/images/2016/06/drone_diagram.png)
 
 Also external [and internal photos](https://fccid.io/document.php?id=1301518) on how the different boards and components look like.
 
@@ -78,9 +73,9 @@ At this point, the BLC board is the one I took a look at... also, for [higher qu
 
 With a multimeter, the [Atmega8A datasheet](https://www.atmel.com/Images/Atmel-8159-8-bit-AVR-microcontroller-ATmega8A_summary.pdf) and [GIMP](https://www.gimp.org/) it is straightforward to map out the pins from the microcontroller to the board test points:
 
-![Drone motor pinout](https://blogs.nopcode.org/brainstorm/images/2016/06/drone_motor_pinout.jpg)
+![Drone motor pinout](/brainstorm/images/2016/06/drone_motor_pinout.jpg)
 
-![Atmega8a MLF package](https://blogs.nopcode.org/brainstorm/images/2016/06/atmega8a_pinout.png)
+![Atmega8a MLF package](/brainstorm/images/2016/06/atmega8a_pinout.png)
 
 See those [MISO/MOSI/SCK](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) and RESET test points in the motor pinout? Those can be used to communicate with our confused AVR microcontroller.
 
@@ -88,7 +83,7 @@ See those [MISO/MOSI/SCK](https://en.wikipedia.org/wiki/Serial_Peripheral_Interf
 
 Using a Raspberry Pi one's [GPIO pins](https://en.wikipedia.org/wiki/General-purpose_input/output) acting as a microcontroller's programmer and [AVRdude](https://www.nongnu.org/avrdude/) running on it (just a plain `apt-get install avrdude` away on a recent raspbian), we can read and write the contents of the faulty motor board:
 
-![ARDrone motor pinout](https://blogs.nopcode.org/brainstorm/images/2016/06/raspberry_pi_motor_gpio.jpg)
+![ARDrone motor pinout](/brainstorm/images/2016/06/raspberry_pi_motor_gpio.jpg)
 
 The pinouts in AVRdude must be defined in their **physical mapping**. There are tons of [diagrams available online](https://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/) on how those are distributed in the different raspberry pi versions, so pick and choose your favorite rpi GPIO pins and tell AVRdude accordingly via `/etc/avrdude.conf`:
 
@@ -190,6 +185,6 @@ In any case, that's it, **I just saved the environment and $50 by unlocking an i
 
 There are a few bits missing on how I debugged this issue and saved some followup reverse engineering work [Hugo Perquin did on his blog](https://blog.perquin.com/blog/ardrone-motor-controller/). About reverse engineering, I might present some work at the first [Radare2 conference](https://rada.re/con/).
 
-[![Radare2 Con](https://blogs.nopcode.org/brainstorm/images/2016/06/radarecon.png)](https://rada.re/con)
+[![Radare2 Con](/brainstorm/images/2016/06/radarecon.png)](https://rada.re/con)
 
 But anyways, I hope to have raised some awareness about [the right to repair](https://newyork.repair.org/) while entertaining some nerds like me ;)

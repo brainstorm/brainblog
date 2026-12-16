@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-05-19T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-05-19T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/20/burkina-faso-10e-dia/
-tags:
-- travel
-title: "Burkina Faso: 10\xE8 dia"
----
++++
+title = "Burkina Faso: 10è dia"
+date = 2007-05-19T14:00:00Z
+aliases = ["2007-05-20-burkina-faso-10e-dia/", "2007/05/20/burkina-faso-10e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Avui arribem força d'hora a l'ESI, pero de seguida veiem que algo passa: tots els estudiants són fora de l'edifici en actitud de protesta. Es tracta d'una vaga per reclamar més diners destinats a l'educació. El delegat de classe ens informa de la situació i ens comunica que avui no hi ha classe. Aprofitaré doncs per anar per feina amb el servidor.
 

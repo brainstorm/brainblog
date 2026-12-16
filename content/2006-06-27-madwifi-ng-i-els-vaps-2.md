@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2006-06-26T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2006-06-26T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/06/27/madwifi-ng-i-els-vaps-2/
-tags:
-- security
-- software
-- unix
-- wifi
-title: MadWiFi-ng i els VAPs
----
++++
+title = "MadWiFi-ng i els VAPs"
+date = 2006-06-26T14:00:00Z
+aliases = ["2006-06-27-madwifi-ng-i-els-vaps-2/", "2006/06/27/madwifi-ng-i-els-vaps-2/"]
+
+[taxonomies]
+tags = ["security", "software", "unix", "wifi"]
++++
 
 Els que estigueu posats en temes wifi sota unix sabreu que [madwifi-ng][1] és la nova branca dels drivers d'atheros. No tindria massa sentit parlar-ne si no fos perquè incorpora una sèrie de millores molt interessants. Una d'elles es el suport per <acronym title="Virtual Access Point">VAP's</acronym> que ens permetrà usar **varies interfícies amb una mateixa ràdio 802.11b/g**. Anem als exemples concrets:
 

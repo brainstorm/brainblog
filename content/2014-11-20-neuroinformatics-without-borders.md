@@ -1,16 +1,12 @@
----
-author: brainstorm
-date: '2014-11-19T13:00:00.000000+00:00'
-excerpt: The entanglement of electrophysiology data formats... is there a fix for
-  Babel?
-layout: post
-modified: '2014-11-19T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2014/11/20/neuroinformatics_without_borders
-tags:
-- e-phys
-- neuroscience
-title: Neuroinformatics Without Borders, day 1
----
++++
+title = "Neuroinformatics Without Borders, day 1"
+date = 2014-11-19T13:00:00Z
+description = "The entanglement of electrophysiology data formats... is there a fix for Babel?"
+aliases = ["2014-11-20-neuroinformatics-without-borders/", "2014/11/20/neuroinformatics_without_borders/"]
+
+[taxonomies]
+tags = ["e-phys", "neuroscience"]
++++
 
 ## Intro
 

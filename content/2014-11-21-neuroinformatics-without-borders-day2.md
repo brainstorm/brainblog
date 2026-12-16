@@ -1,15 +1,12 @@
----
-author: brainstorm
-date: '2014-11-20T13:00:00.000000+00:00'
-excerpt: Exploring Thunder, Spark and HDF5
-layout: post
-modified: '2014-11-20T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2014/11/21/neuroinformatics_without_borders_day2
-tags:
-- e-phys
-- neuroscience
-title: Neuroinformatics Without Borders, day 2
----
++++
+title = "Neuroinformatics Without Borders, day 2"
+date = 2014-11-20T13:00:00Z
+description = "Exploring Thunder, Spark and HDF5"
+aliases = ["2014-11-21-neuroinformatics-without-borders-day2/", "2014/11/21/neuroinformatics_without_borders_day2/"]
+
+[taxonomies]
+tags = ["e-phys", "neuroscience"]
++++
 
 ## HDF5 and Spark do not play well with each other...
 

@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-05-10T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-05-10T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/11/burkina-faso-3er-dia/
-tags:
-- travel
-title: 'Burkina Faso: 3er dia'
----
++++
+title = "Burkina Faso: 3er dia"
+date = 2007-05-10T14:00:00Z
+aliases = ["2007-05-11-burkina-faso-3er-dia/", "2007/05/11/burkina-faso-3er-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Em desperto sense una sola picada ! La tela antimosquits ha estat tot un èxit, ha valgut la pena posar-la. Desde dins veig volar uns quants mosquits que busquen picar-me. Tot just surto de la tela i em poso a matar-ne uns quants... cauen 8 i quan marxo de l'habitació encara en queden ! :-S
 

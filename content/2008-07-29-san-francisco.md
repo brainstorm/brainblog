@@ -1,17 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-07-28T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-07-28T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/07/29/san-francisco/
-tags:
-- travel
-- university
-title: San Francisco
----
++++
+title = "San Francisco"
+date = 2008-07-28T14:00:00Z
+aliases = ["2008-07-29-san-francisco/", "2008/07/29/san-francisco/"]
+
+[taxonomies]
+tags = ["travel", "university"]
++++
 
 Aquest és un post-draft de la meva visita a San Francisco & San Diego, California que es va quedar així fa uns anys, deixo a la vostra imaginació el recorregut/experiències :) 
 

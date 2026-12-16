@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-06-26T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889312
-excerpt: null
-layout: post
-modified: '2006-06-26T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/06/27/sms-with-gnokii-and-nokia-6230i/
-tags:
-- gadgets
-- howto
-- unix
-title: SMS with gnokii and nokia 6230i
----
++++
+title = "SMS with gnokii and nokia 6230i"
+date = 2006-06-26T14:00:00Z
+aliases = ["2006-06-27-sms-with-gnokii-and-nokia-6230i/", "2006/06/27/sms-with-gnokii-and-nokia-6230i/"]
+
+[taxonomies]
+tags = ["gadgets", "howto", "unix"]
++++
 
 Sending sms via bluetooth with gentoo is "fairly" simple:
 

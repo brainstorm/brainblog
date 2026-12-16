@@ -1,19 +1,11 @@
----
-author: brainstorm
-date: '2008-09-04T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890183
-excerpt: null
-layout: post
-modified: '2008-09-04T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/05/india-airtelin-gprs-mini-howto/
-tags:
-- gadgets
-- howto
-- inet
-- travel
-title: 'India: Airtel.in GPRS mini-howto'
----
++++
+title = "India: Airtel.in GPRS mini-howto"
+date = 2008-09-04T14:00:00Z
+aliases = ["2008-09-05-india-airtelin-gprs-mini-howto/", "2008/09/05/india-airtelin-gprs-mini-howto/"]
+
+[taxonomies]
+tags = ["gadgets", "howto", "inet", "travel"]
++++
 
 [<img src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2008/09/logo_airtel_in.jpg" alt="" title="logo_airtel_in" width="103" height="61" class="alignright size-medium wp-image-156" />][1]  
 If you ever happen to need GPRS "MoBoffice" data connection in India with [Airtel.in][2], keep in mind that after activating your pre-paid SIM-card you should:

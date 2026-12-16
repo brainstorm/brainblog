@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2007-05-06T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890057
-excerpt: null
-layout: post
-modified: '2007-05-06T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/07/san-diego-vs-burkina-faso-en-traceroutes/
-tags:
-- inet
-- jokes
-- travel
-title: San Diego vs Burkina Faso en traceroutes
----
++++
+title = "San Diego vs Burkina Faso en traceroutes"
+date = 2007-05-06T14:00:00Z
+aliases = ["2007-05-07-san-diego-vs-burkina-faso-en-traceroutes/", "2007/05/07/san-diego-vs-burkina-faso-en-traceroutes/"]
+
+[taxonomies]
+tags = ["inet", "jokes", "travel"]
++++
 
 Al anar de viatge, hi ha qui col·lecciona cromos, segells, etiquetes, ampolles, HTC's, etc... Jo si tinc un teclat a prop, procuro col·leccionar traceroutes desde llocs on vaig cap a casa (nopcode.org) ;-P
 

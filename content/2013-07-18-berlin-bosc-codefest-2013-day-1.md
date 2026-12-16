@@ -1,19 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2013-07-17T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2013-07-17T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2013/07/18/berlin-bosc-codefest-2013-day-1/
-tags:
-- bio
-- cloud
-- software
-- unix
-title: Berlin BOSC Codefest 2013, day 1
----
++++
+title = "Berlin BOSC Codefest 2013, day 1"
+date = 2013-07-17T14:00:00Z
+aliases = ["2013-07-18-berlin-bosc-codefest-2013-day-1/", "2013/07/18/berlin-bosc-codefest-2013-day-1/"]
+
+[taxonomies]
+tags = ["bio", "cloud", "software", "unix"]
++++
 
 I'm at the 4th [Bioinformatics Open Source Conference][1] in a warm and sunny Berlin.
 

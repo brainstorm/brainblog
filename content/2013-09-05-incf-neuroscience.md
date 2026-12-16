@@ -1,21 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2013-09-04T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2013-09-04T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2013/09/05/incf-neuroscience/
-tags:
-- bio
-- security
-- software
-- university
-- unix
-- uppnex
-title: INCF and the quest for global data sharing in neuroscience
----
++++
+title = "INCF and the quest for global data sharing in neuroscience"
+date = 2013-09-04T14:00:00Z
+aliases = ["2013-09-05-incf-neuroscience/", "2013/09/05/incf-neuroscience/"]
+
+[taxonomies]
+tags = ["bio", "security", "software", "university", "unix", "uppnex"]
++++
 
 <img alt="" src="https://www.can-acn.org/meeting2012/images/incf-logo.png" width="277" height="155" />
 
@@ -57,7 +47,7 @@ So INCF's purpose is to be the [*glia*][7] between several neuroscience research
 [Dataspace][9], [<acronym title="Digital Atlasing Infrastructure">DAI</acronym><acronym></acronym>][10] and [NeuroLex][11] are outcomes of the [INCF][12] initiatives, supporting the community over the years [since 2005][13].
 
 <center>
-  <img class="aligncenter size-medium wp-image-771" alt="INCF mug" src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2013/09/DSC_6316-230x300.jpg" width="230" height="300" />
+  <img class="aligncenter size-medium wp-image-771" alt="INCF mug" src="/brainstorm/wp-content/uploads/2013/09/DSC_6316-230x300.jpg" width="230" height="300" />
 </center>
 
 Other interesting community projects that assist scientists in running and keeping track of experiments in the neuroinformatics community are: [Sumatra][14], [BrainImagingPipelines][15] and a [W3C-PROV][16] framework for [data provenance][17], make sure you open browser tabs on those links, they are definitely worth checking!

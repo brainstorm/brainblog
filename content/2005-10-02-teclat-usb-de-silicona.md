@@ -1,20 +1,15 @@
----
-author: brainstorm
-date: '2005-10-01T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889479
-excerpt: null
-layout: post
-modified: '2005-10-01T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/10/02/teclat-usb-de-silicona/
-tags:
-- gadgets
-title: Teclat USB de silicona
----
++++
+title = "Teclat USB de silicona"
+date = 2005-10-01T14:00:00Z
+aliases = ["2005-10-02-teclat-usb-de-silicona/", "2005/10/02/teclat-usb-de-silicona/"]
+
+[taxonomies]
+tags = ["gadgets"]
++++
 
 <p>El meu pare m'ha portat un teclat curiós:</p>
-<p><a href='https://blogs.nopcode.org/brainstorm/wp-content/images/teclat_silicona1.jpg'><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-teclat_silicona1.jpg' alt='teclat silicona desplegat' /></a></p>
-<p><a href='https://blogs.nopcode.org/brainstorm/wp-content/images/teclat_silicona2.jpg'><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-teclat_silicona2.jpg' alt='teclat silicona plegat' /></a></p>
+<p><a href='/brainstorm/wp-content/images/teclat_silicona1.jpg'><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-teclat_silicona1.jpg' alt='teclat silicona desplegat' /></a></p>
+<p><a href='/brainstorm/wp-content/images/teclat_silicona2.jpg'><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-teclat_silicona2.jpg' alt='teclat silicona plegat' /></a></p>
 <p>Per a que funcioni amb linux, és necessari tenir suport HID al kernel (Device Drivers->USB Support->USB Human Interface Device (full HID) support & HID input layer support):</p>
 <pre>
 # grep HID .config

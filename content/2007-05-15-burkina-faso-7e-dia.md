@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-14T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890045
-excerpt: null
-layout: post
-modified: '2007-05-14T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/15/burkina-faso-7e-dia/
-tags:
-- travel
-title: "Burkina Faso: 7\xE8 dia"
----
++++
+title = "Burkina Faso: 7è dia"
+date = 2007-05-14T14:00:00Z
+aliases = ["2007-05-15-burkina-faso-7e-dia/", "2007/05/15/burkina-faso-7e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Fins ara no us havia mostrat la primera imatge del mati, aqui la teniu :) 
 

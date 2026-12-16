@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2006-06-14T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888746
-excerpt: null
-layout: post
-modified: '2006-06-14T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/06/15/asterisk-perlagi/
-tags:
-- software
-- unix
-title: Asterisk Perl::AGI
----
++++
+title = "Asterisk Perl::AGI"
+date = 2006-06-14T14:00:00Z
+aliases = ["2006-06-15-asterisk-perlagi/", "2006/06/15/asterisk-perlagi/"]
+
+[taxonomies]
+tags = ["software", "unix"]
++++
 
 Bé, després d'un bon munt de temps de silenci, per fi he acabat examens finals projectes & pràctiques varies ! :) Volia comentar una petita part del que hem estat fent com a projecte de xarxes i sistemes operatius ([PXCSO][1]) que trobo força interessant. 
 

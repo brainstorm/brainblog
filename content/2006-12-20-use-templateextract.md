@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2006-12-19T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889372
-excerpt: null
-layout: post
-modified: '2006-12-19T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/12/20/use-templateextract/
-tags:
-- inet
-- software
-- unix
-title: use Template::Extract;
----
++++
+title = "use Template::Extract;"
+date = 2006-12-19T13:00:00Z
+aliases = ["2006-12-20-use-templateextract/", "2006/12/20/use-templateextract/"]
+
+[taxonomies]
+tags = ["inet", "software", "unix"]
++++
 
 Fa un temps que sóc aficionat a fer scripts que fan [screen scraping][1] (web spidering). Els meus primers tantejos van ser amb el fantàstic mòdul [LWP][2]. Amb una mica de paciència, fent GETs i POSTs on tocava, [url-encodejant][3] i en alguns casos usant un grapat d'expressions regulars podia extreure les dades d'una pàgina web i mostrar-les en el format que m'interessava, emmagatzemar-les en una BD, etc...
 

@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2005-09-24T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-09-24T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/09/25/cacert-and-ssl-server-certificates/
-tags:
-- inet
-- security
-- unix
-title: CAcert and SSL Server certificates
----
++++
+title = "CAcert and SSL Server certificates"
+date = 2005-09-24T14:00:00Z
+aliases = ["2005-09-25-cacert-and-ssl-server-certificates/", "2005/09/25/cacert-and-ssl-server-certificates/"]
+
+[taxonomies]
+tags = ["inet", "security", "unix"]
++++
 
 I've recently changed my ssl certificates to fix some problems regarding subdomain handling. As firefox and other browsers complained:
 

@@ -1,19 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-09-11T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2010-09-11T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2010/09/12/android-adb-no-permissions-issue/
-tags:
-- android
-- gadgets
-- howto
-- software
-title: Android ADB no permissions issue
----
++++
+title = "Android ADB no permissions issue"
+date = 2010-09-11T14:00:00Z
+aliases = ["2010-09-12-android-adb-no-permissions-issue/", "2010/09/12/android-adb-no-permissions-issue/"]
+
+[taxonomies]
+tags = ["android", "gadgets", "howto", "software"]
++++
 
 It took a while to figure out this little annoying config issue while setting my android phone for development, so here it goes (thanks to comments on [androidboss.com][1]).
 

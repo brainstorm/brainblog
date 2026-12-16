@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2008-09-08T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888559
-excerpt: null
-layout: post
-modified: '2008-09-08T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/09/india-4rt-dia-pushkar/
-tags:
-- travel
-title: 'India: 4rt dia, Pushkar'
----
++++
+title = "India: 4rt dia, Pushkar"
+date = 2008-09-08T14:00:00Z
+aliases = ["2008-09-09-india-4rt-dia-pushkar/", "2008/09/09/india-4rt-dia-pushkar/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 D'Ajmer, ciutat pont per enllacar un bon munt de busos a diferents destinacions, em dirigeixo a [Pushkar][1].
 

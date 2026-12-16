@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2007-02-13T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889060
-excerpt: null
-layout: post
-modified: '2007-02-13T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/02/14/cap-al-3gsm-world-congress/
-tags:
-- gadgets
-- hardware
-- wifi
-title: Cap al 3GSM World Congress
----
++++
+title = "Cap al 3GSM World Congress"
+date = 2007-02-13T13:00:00Z
+aliases = ["2007-02-14-cap-al-3gsm-world-congress/", "2007/02/14/cap-al-3gsm-world-congress/"]
+
+[taxonomies]
+tags = ["gadgets", "hardware", "wifi"]
++++
 
 Doncs si, he estat per allà dins dos dies lluïnt un passi on posa "MANTENIMIENTO", i es que juntament amb més gent m'han contractat temporalment per oferir suport a la xarxa wifi de la fira... però primer anem al gra:
 

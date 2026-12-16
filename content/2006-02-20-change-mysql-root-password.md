@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2006-02-19T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2006-02-19T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/02/20/change-mysql-root-password/
-tags:
-- howto
-- security
-- software
-title: Change MySQL root password
----
++++
+title = "Change MySQL root password"
+date = 2006-02-19T13:00:00Z
+aliases = ["2006-02-20-change-mysql-root-password/", "2006/02/20/change-mysql-root-password/"]
+
+[taxonomies]
+tags = ["howto", "security", "software"]
++++
 
 So you forgot your MySQL database password ? Don't worry, I'll go straight to the point:
 

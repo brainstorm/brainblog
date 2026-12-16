@@ -1,20 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2013-07-18T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2013-07-18T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2013/07/19/berlin-bosc-codefest-2013-day-2/
-tags:
-- bio
-- cloud
-- python
-- software
-- uppnex
-title: Berlin BOSC Codefest 2013, day 2
----
++++
+title = "Berlin BOSC Codefest 2013, day 2"
+date = 2013-07-18T14:00:00Z
+aliases = ["2013-07-19-berlin-bosc-codefest-2013-day-2/", "2013/07/19/berlin-bosc-codefest-2013-day-2/"]
+
+[taxonomies]
+tags = ["bio", "cloud", "python", "software", "uppnex"]
++++
 
 Here I am in my second day of the BOSC hackathon, polishing work from tomorrow, but also seeing new interesting projects taking off. These are my notes from the second day. See also my [notes from the first day][1].
 

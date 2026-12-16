@@ -1,17 +1,12 @@
----
-author: brainstorm
-date: '2016-06-15T14:00:00.000000+00:00'
-excerpt: Midway mentoring and future activities for Google Summer of Code 2016 with
-  Anton Khodak
-layout: post
-modified: '2016-06-15T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2016/06/16/gsoc-2016-post-midterm
-tags:
-- code
-- bioinformatics
-- bcbio
-title: GSoC 2016 Post-midterm ideas
----
++++
+title = "GSoC 2016 Post-midterm ideas"
+date = 2016-06-15T14:00:00Z
+description = "Midway mentoring and future activities for Google Summer of Code 2016 with Anton Khodak"
+aliases = ["2016-06-16-gsoc-2016-post-midterm-ideas/", "2016/06/16/gsoc-2016-post-midterm/"]
+
+[taxonomies]
+tags = ["code", "bioinformatics", "bcbio"]
++++
 
 ## GSoC 2016 Post-midterm ideas
 

@@ -1,15 +1,12 @@
----
-author: brainstorm
-date: '2015-12-01T13:00:00.000000+00:00'
-excerpt: Organizing a two day workshop on (scientific) software and data
-layout: post
-modified: '2015-12-01T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2015/12/02/software-and-data-carpentry-workshop-2015
-tags:
-- education
-- code
-title: Software and Data Carpentry Workshop 2015
----
++++
+title = "Software and Data Carpentry Workshop 2015"
+date = 2015-12-01T13:00:00Z
+description = "Organizing a two day workshop on (scientific) software and data"
+aliases = ["2015-12-02-software-and-data-carpentry-workshop-2015/", "2015/12/02/software-and-data-carpentry-workshop-2015/"]
+
+[taxonomies]
+tags = ["education", "code"]
++++
 
 ## Organizing the workshop
 
@@ -63,13 +60,13 @@ https://plot.ly/ipython-notebooks/bioinformatics/
 
 For which there are [exercises for those students willing to earn swedish university credits](https://github.com/pythonkurs/2015-11-30-swc_data/blob/gh-pages/bio-visualization-lab.ipynb). After some glitches with Python 2 vs Python 3 Jupyter notebooks, students get to know how to analyze data from the [FANTOM5 consortium](https://fantom.gsc.riken.jp/5/).
 
-![oxana_ahmed]({{ site.url }}/images/2015/12/oxana_ahmed.jpg)
+![oxana_ahmed](/brainstorm/images/2015/12/oxana_ahmed.jpg)
 
 After getting some expression heatmaps and good insight from Oxana, [Ahmed KachKach](https://kachkach.com/), currently interning at Spotify AB machine learning division, delights the audience with a detailed analysis of a [toy dataset on breast cancer](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) by using an [extremely well documented introduction to machine learning notebook](https://github.com/halflings/bio-data-workshop/blob/master/notebook.ipynb).
 
 In order to explain PCA graphically to students, Ahmed uses an excellent [web visualization to illustrate how variable decomposition/projection works in PCA](https://setosa.io/ev/).
 
-![swc_data_students]({{ site.url }}/images/2015/12/swc_data_students.jpg)
+![swc_data_students](/brainstorm/images/2015/12/swc_data_students.jpg)
 
 Right after that machine learning introduction, I show how one can enact reproducible [(and interactive!) notebooks via mybinder.org](https://github.com/brainstorm/scikit-allel-tests) service by [exploring a small scikit-allel dataset](https://app.mybinder.org/2222694185/notebooks/scikit-allel-small-data.ipynb). Furthermore, more visualization techniques are shown via my current explorations of [HivePlots](https://hiveplot.net) as an alternative way of [visualizing structural genomic variations in cancer samples](https://github.com/brainstorm/cancer-hiveplots).
 

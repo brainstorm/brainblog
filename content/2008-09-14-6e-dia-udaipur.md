@@ -1,18 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-13T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889901
-excerpt: null
-layout: post
-modified: '2008-09-13T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/14/6e-dia-udaipur/
-tags:
-- travel
-title: '6e dia: Udaipur'
----
++++
+title = "6e dia: Udaipur"
+date = 2008-09-13T14:00:00Z
+aliases = ["2008-09-14-6e-dia-udaipur/", "2008/09/14/6e-dia-udaipur/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Arribant ben tard per la nit li indico al ricksawero de torn que em porti a un lloc on:
 

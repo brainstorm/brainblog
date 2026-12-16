@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-19T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889426
-excerpt: null
-layout: post
-modified: '2007-05-19T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/20/burkina-faso-9e-dia/
-tags:
-- travel
-title: "Burkina Faso: 9\xE8 dia"
----
++++
+title = "Burkina Faso: 9è dia"
+date = 2007-05-19T14:00:00Z
+aliases = ["2007-05-20-burkina-faso-9e-dia/", "2007/05/20/burkina-faso-9e-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 De bon matí i amb una mica de pressa pujem al cotxe d'Athanase. Avui ens acompanyen altres professors de l'ESI, en Xavi procura mantenir un diàleg animat amb ells, provo a mantenir l'atenció i mirar d'entendre sobre què estan parlant... se'm dóna millor fer fotos, entenc ben poca cosa :-S De sobte en Xavi es percata d'algo important:
 

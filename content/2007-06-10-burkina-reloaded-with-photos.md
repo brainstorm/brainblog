@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-06-09T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-06-09T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/06/10/burkina-reloaded-with-photos/
-tags:
-- travel
-title: Burkina reloaded (with photos) !
----
++++
+title = "Burkina reloaded (with photos) !"
+date = 2007-06-09T14:00:00Z
+aliases = ["2007-06-10-burkina-reloaded-with-photos/", "2007/06/10/burkina-reloaded-with-photos/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 I just wanted to thank all the people involved in this project and all the readers, friends, comments and support received during my stay in Burkina Faso: Thanks to all ! :) 
 

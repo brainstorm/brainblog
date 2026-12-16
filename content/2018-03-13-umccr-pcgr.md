@@ -1,16 +1,12 @@
----
-author: brainstorm
-date: '2018-03-12T20:00:00.000000+00:00'
-excerpt: How UMCCR automated cancer report generation by depositing VCF files in S3 buckets and a couple of lambdas
-layout: post
-modified: '2018-03-12T20:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2018/03/13/productionalizing-cancer-reporting
-tags:
-- umccr
-- automation
-- bioinformatics
-title: Productionalising cancer reporting
----
++++
+title = "Productionalising cancer reporting"
+date = 2018-03-12T20:00:00Z
+description = "How UMCCR automated cancer report generation by depositing VCF files in S3 buckets and a couple of lambdas"
+aliases = ["2018-03-13-umccr-pcgr/", "2018/03/13/productionalizing-cancer-reporting/"]
+
+[taxonomies]
+tags = ["umccr", "automation", "bioinformatics"]
++++
 
 [In a previous blogpost][umccr_arteria] I showed how [StackStorm][stackstorm] can fill some gaps in scientific application integration. Here I will describe how one of those applications looks like from the inside.
 
@@ -32,7 +28,7 @@ So we can quickly fire up a machine with our PCGR image and start working, i.e. 
 
 Alternatively, we can automate this manual process further and potentially encourage other researchers and RSEs to do the same or better:
 
-{{<tweet 969742149334921217>}}
+{{ <tweet url="https://twitter.com/braincode/status/969742149334921217" /> }}
 
 ### Generating a cancer patient report
 

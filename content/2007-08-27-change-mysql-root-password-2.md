@@ -1,20 +1,11 @@
----
-author: brainstorm
-date: '2007-08-26T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889117
-excerpt: null
-layout: post
-modified: '2007-08-26T14:00:00.000000+00:00'
-openid_comments:
-- a:1:{i:0;s:4:"8559";}
-permalink: https://blogs.nopcode.org/brainstorm/2007/08/27/change-mysql-root-password-2/
-tags:
-- howto
-- security
-- software
-title: Change MySQL root password
----
++++
+title = "Change MySQL root password"
+date = 2007-08-26T14:00:00Z
+aliases = ["2007-08-27-change-mysql-root-password-2/", "2007/08/27/change-mysql-root-password-2/"]
+
+[taxonomies]
+tags = ["howto", "security", "software"]
++++
 
 So you forgot your MySQL root password ? Don't worry, logging in is easy as 1,2,3:
 

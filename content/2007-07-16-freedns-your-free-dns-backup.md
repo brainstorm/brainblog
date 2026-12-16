@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2007-07-15T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889544
-excerpt: null
-layout: post
-modified: '2007-07-15T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/07/16/freedns-your-free-dns-backup/
-tags:
-- inet
-- software
-- unix
-title: 'FreeDNS: Your free DNS backup'
----
++++
+title = "FreeDNS: Your free DNS backup"
+date = 2007-07-15T14:00:00Z
+aliases = ["2007-07-16-freedns-your-free-dns-backup/", "2007/07/16/freedns-your-free-dns-backup/"]
+
+[taxonomies]
+tags = ["inet", "software", "unix"]
++++
 
 As I exposed on a [previous post][1], I was planning to replicate my DNS server using [FreeDNS][2] as a secondary nameserver for redundancy. My main concern was how to overcome the 20 subdomain limit advertised by FreeDNS. 
 

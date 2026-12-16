@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-07T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888864
-excerpt: null
-layout: post
-modified: '2007-05-07T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/08/burkina-faso-viatge-1er-dia/
-tags:
-- travel
-title: 'Burkina Faso: Viatge & 1er dia'
----
++++
+title = "Burkina Faso: Viatge & 1er dia"
+date = 2007-05-07T14:00:00Z
+aliases = ["2007-05-08-burkina-faso-viatge-1er-dia/", "2007/05/08/burkina-faso-viatge-1er-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Ja sóc a Ouaga, després d'alguna correcuita per l'aeroport francés per un canvi de porta d'embarcament imprevist... què seria del viatger sense aquestes emocions ?
 

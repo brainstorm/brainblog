@@ -1,21 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2010-03-04T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888608
-excerpt: null
-layout: post
-modified: '2010-03-04T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2010/03/05/vmware-vapp-from-vsphere-to-kvm/
-tags:
-- howto
-- software
-- unix
-- virtualization
-title: VMware vApp (from vSphere) to KVM
----
++++
+title = "VMware vApp (from vSphere) to KVM"
+date = 2010-03-04T13:00:00Z
+aliases = ["2010-03-05-vmware-vapp-from-vsphere-to-kvm/", "2010/03/05/vmware-vapp-from-vsphere-to-kvm/"]
+
+[taxonomies]
+tags = ["howto", "software", "unix", "virtualization"]
++++
 
 So we have a simple migration at hand looking at the current virtualization landscape, right ?
 

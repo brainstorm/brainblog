@@ -1,16 +1,12 @@
----
-author: brainstorm
-date: '2018-03-12T16:00:00.000000+00:00'
-excerpt: Automating a sequencing center with open source event-driven automation
-layout: post
-modified: '2018-03-12T16:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2018/03/12/umccr-arteria
-tags:
-- umccr
-- automation
-- bioinformatics
-title: Event driven automation for DNA sequencing centers with StackStorm and Arteria at UMCCR
----
++++
+title = "Event driven automation for DNA sequencing centers with StackStorm and Arteria at UMCCR"
+date = 2018-03-12T16:00:00Z
+description = "Automating a sequencing center with open source event-driven automation"
+aliases = ["2018-03-12-umccr-arteria/", "2018/03/12/umccr-arteria/"]
+
+[taxonomies]
+tags = ["umccr", "automation", "bioinformatics"]
++++
 
 TL;DR:
 

@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2005-12-04T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-12-04T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/12/05/lisa05-segon-dia/
-tags:
-- security
-- software
-- travel
-- unix
-title: 'LISA''05: Segon dia'
----
++++
+title = "LISA'05: Segon dia"
+date = 2005-12-04T13:00:00Z
+aliases = ["2005-12-05-lisa05-segon-dia/", "2005/12/05/lisa05-segon-dia/"]
+
+[taxonomies]
+tags = ["security", "software", "travel", "unix"]
++++
 
 Avui tocava ["Security without firewalls"][1]... sonava interessant... **sonava**. Ha acabat sent un cúmul de " basic good admin practices", tot i això, una tool que ha mencionat m'ha cridat l'atenció: [cfengine][2]. Permet centralitzar la configuracions heterogenees de diversos hosts, evitant haver de mantenir cada màquina individualment e incorpora mecanismes de recuperació per fer fallback a un estat conegut i funcional (per exemple quan es produeix un update que trenca configuracions). Per als qui els agraden els [replacements][3], també existeix [Puppet][4] que es basa en el mateix principi i està escrit en ruby.
 

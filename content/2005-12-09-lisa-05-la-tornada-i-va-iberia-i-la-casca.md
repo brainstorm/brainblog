@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2005-12-08T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-12-08T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/12/09/lisa-05-la-tornada-i-va-iberia-i-la-casca/
-tags:
-- travel
-title: 'LISA ''05: La tornada... i va Iberia i la casca'
----
++++
+title = "LISA '05: La tornada... i va Iberia i la casca"
+date = 2005-12-08T13:00:00Z
+aliases = ["2005-12-09-lisa-05-la-tornada-i-va-iberia-i-la-casca/", "2005/12/09/lisa-05-la-tornada-i-va-iberia-i-la-casca/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Fins a cert punt és assumible que agafant 3 avions un mateix dia, alguna cosa falli (SD->Philadelphia->Madrid->BCN)... i està clar, de tot el trajecte, havia de ser Iberia qui em perdés l'equipatge a Madrid :-/
 
@@ -20,11 +17,11 @@ Doncs bé, un cop a Madrid, i al veure que les maletes no sortien vem anar pregu
   </p> <table>
     <tr>
       <td>
-        <a href='https://blogs.nopcode.org/brainstorm/wp-content/images/maleta_petada.jpg'><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-maleta_petada.jpg' alt='Maleta petada' /></a>
+        <a href='/brainstorm/wp-content/images/maleta_petada.jpg'><img src='/brainstorm/wp-content/images/thumb-maleta_petada.jpg' alt='Maleta petada' /></a>
       </td>
       
       <td>
-        <a href='https://blogs.nopcode.org/brainstorm/wp-content/images/maleta_petada2.jpg'><img src='https://blogs.nopcode.org/brainstorm/wp-content/images/thumb-maleta_petada2.jpg' alt='Maleta Petada 2' /></a>
+        <a href='/brainstorm/wp-content/images/maleta_petada2.jpg'><img src='/brainstorm/wp-content/images/thumb-maleta_petada2.jpg' alt='Maleta Petada 2' /></a>
       </td>
     </tr>
   </table>

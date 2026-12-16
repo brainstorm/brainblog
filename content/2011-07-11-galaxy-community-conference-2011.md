@@ -1,20 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-07-10T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2011-07-10T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2011/07/11/galaxy-community-conference-2011/
-tags:
-- bio
-- cloud
-- software
-- unix
-- uppnex
-title: Galaxy community conference 2011
----
++++
+title = "Galaxy community conference 2011"
+date = 2011-07-10T14:00:00Z
+aliases = ["2011-07-11-galaxy-community-conference-2011/", "2011/07/11/galaxy-community-conference-2011/"]
+
+[taxonomies]
+tags = ["bio", "cloud", "software", "unix", "uppnex"]
++++
 
 It has been a while since the [GCC2011][1] took place in [Lunteren][2], in the Netherlands. As a result of my visit, I gained some more valuable insight about what I like to call the [metasploit][3] of [computational biology][4], if such an analogy could be made between computer security and biology.
 

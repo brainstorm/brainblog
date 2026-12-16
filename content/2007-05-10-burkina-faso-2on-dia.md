@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2007-05-09T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888681
-excerpt: null
-layout: post
-modified: '2007-05-09T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/10/burkina-faso-2on-dia/
-tags:
-- travel
-title: 'Burkina Faso: 2on dia'
----
++++
+title = "Burkina Faso: 2on dia"
+date = 2007-05-09T14:00:00Z
+aliases = ["2007-05-10-burkina-faso-2on-dia/", "2007/05/10/burkina-faso-2on-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 M'aixeco gairebé xop, pràcticament no he dormit per culpa de la calorada :-S
 

@@ -1,16 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-22T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2008-09-22T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/23/10e-dia-jaisalmer/
-tags:
-- travel
-title: '10e dia: Jaisalmer'
----
++++
+title = "10e dia: Jaisalmer"
+date = 2008-09-22T14:00:00Z
+aliases = ["2008-09-23-10e-dia-jaisalmer/", "2008/09/23/10e-dia-jaisalmer/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Despres de matinar de valent per agafar el tren a temps (5am), IndiaRail ens obsequia amb un retras de **4 hores** per el nostre tren. Com a usuari casual de renfe, em prenc la noticia amb filosofia. De fet, varis [recursos][1] a internet sobre el funcionament dels trens indis ja ens advertien d'aquests "imprevistos".
 

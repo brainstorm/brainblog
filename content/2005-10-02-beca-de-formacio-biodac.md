@@ -1,15 +1,11 @@
----
-author: brainstorm
-date: '2005-10-01T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-10-01T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/10/02/beca-de-formacio-biodac/
-tags:
-- bio
-- university
-title: "Beca de formació BioDAC"
----
++++
+title = "Beca de formació BioDAC"
+date = 2005-10-01T14:00:00Z
+aliases = ["2005-10-02-beca-de-formacio-biodac/", "2005/10/02/beca-de-formacio-biodac/"]
+
+[taxonomies]
+tags = ["bio", "university"]
++++
 
 Recentment m'han agafat per una beca de formació al [departament][1] on [treballo][2] actualment. Desconeixia totalment l'existència d'aquest tipus de [beques][3] que ofereixen els diferents departaments de la UPC als estudiants. Si sou estudiants de la UPC i us interessa el tema, mireu els [requisits][4].
 

@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2007-05-12T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2007-05-12T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/05/13/burkina-faso-4rt-dia/
-tags:
-- travel
-title: 'Burkina Faso: 4rt dia'
----
++++
+title = "Burkina Faso: 4rt dia"
+date = 2007-05-12T14:00:00Z
+aliases = ["2007-05-13-burkina-faso-4rt-dia/", "2007/05/13/burkina-faso-4rt-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Seguint l'horari que ens ha estat establert, dono dues hores de classe. Continuo explicant conceptes de seguretat en xarxes wireless. Durant uns moments m'envaeix la sensació que ningú entén què estic explicant... i efectivament, s'aixequen quatre braços esperant respostes: què és un firewall ?
 

@@ -1,18 +1,11 @@
----
-author: brainstorm
-date: '2007-09-26T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889560
-excerpt: null
-layout: post
-modified: '2007-09-26T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2007/09/27/bootar-raid-en-mode-degradat-amb-ubuntu-server-704/
-tags:
-- hardware
-- software
-- unix
-title: Bootar RAID en mode degradat amb Ubuntu Server 7.04
----
++++
+title = "Bootar RAID en mode degradat amb Ubuntu Server 7.04"
+date = 2007-09-26T14:00:00Z
+aliases = ["2007-09-27-bootar-raid-en-mode-degradat-amb-ubuntu-server-704/", "2007/09/27/bootar-raid-en-mode-degradat-amb-ubuntu-server-704/"]
+
+[taxonomies]
+tags = ["hardware", "software", "unix"]
++++
 
 Fa uns dies que havia muntat el típic setup "[fake RAID][1]+LVM" usant tres disc durs amb una combinació de RAID5 i RAID1. Fins aqui, normal. Un cop tot muntat i amb el sistema bootant (grub instal·lat al [MBR][2] de cada un dels discs) he decidit fer les proves típiques per comprovar la fiabilitat del RAID: desconnectar algun dels discs per veure si continua bootant/funcionant.
 

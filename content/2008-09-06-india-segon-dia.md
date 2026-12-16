@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2008-09-05T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888551
-excerpt: null
-layout: post
-modified: '2008-09-05T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/06/india-segon-dia/
-tags:
-- travel
-title: 'India: Segon dia'
----
++++
+title = "India: Segon dia"
+date = 2008-09-05T14:00:00Z
+aliases = ["2008-09-06-india-segon-dia/", "2008/09/06/india-segon-dia/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Primer contacte amb l'estil de "dutxa" indi pel mati: dos cubells, un de gros i un de petit... com si fossim d'acampada :) 
 

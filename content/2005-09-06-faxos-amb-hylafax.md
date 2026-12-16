@@ -1,14 +1,11 @@
----
-author: brainstorm
-date: '2005-09-05T14:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2005-09-05T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2005/09/06/faxos-amb-hylafax/
-tags:
-- unix
-title: Faxos amb Hylafax
----
++++
+title = "Faxos amb Hylafax"
+date = 2005-09-05T14:00:00Z
+aliases = ["2005-09-06-faxos-amb-hylafax/", "2005/09/06/faxos-amb-hylafax/"]
+
+[taxonomies]
+tags = ["unix"]
++++
 
 Sembla que a [diariolinux][1] se m'han avançat mentre tenia aquest post a mitjes, tot i així tinc ganes d'explicar la meva experiència, així que posem-nos mans a la obra :) 
 

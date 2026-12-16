@@ -1,20 +1,16 @@
----
-author: brainstorm
-date: '2016-07-25T14:00:00.000000+00:00'
-excerpt: Bioinformatics with bcbio-nextgen on your Mac
-layout: post
-modified: '2016-07-25T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2016/07/26/bcbio-under-docker-for-osx
-tags:
-- code
-- bioinformatics
-- bcbio
-title: Running bcbio-nextgen and CWL with Docker for Mac
----
++++
+title = "Running bcbio-nextgen and CWL with Docker for Mac"
+date = 2016-07-25T14:00:00Z
+description = "Bioinformatics with bcbio-nextgen on your Mac"
+aliases = ["2016-07-26-bcbio-under-docker-for-osx/", "2016/07/26/bcbio-under-docker-for-osx/"]
+
+[taxonomies]
+tags = ["code", "bioinformatics", "bcbio"]
++++
 
 ## The case for local, dockerized bioinformatics
 
-![Dockerized portable bioinformatics](https://blogs.nopcode.org/brainstorm/images/2016/07/docker_bioinformatics.png)
+![Dockerized portable bioinformatics](/brainstorm/images/2016/07/docker_bioinformatics.png)
 
 Since I started using docker on my local computer (a MacBook Air 11" at the time 
 of writing this), I **encountered issues with boot2docker+VirtualBox combo**. 

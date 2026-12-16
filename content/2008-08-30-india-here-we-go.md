@@ -1,16 +1,11 @@
----
-author: brainstorm
-date: '2008-08-29T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889884
-excerpt: null
-layout: post
-modified: '2008-08-29T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/08/30/india-here-we-go/
-tags:
-- travel
-title: 'India: Here we go !'
----
++++
+title = "India: Here we go !"
+date = 2008-08-29T14:00:00Z
+aliases = ["2008-08-30-india-here-we-go/", "2008/08/30/india-here-we-go/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Ja arriben les vacances, falten escases hores i per fi estem preparats... bé, les motxilles, segur, tot lo altre ja es veurà :D:
 

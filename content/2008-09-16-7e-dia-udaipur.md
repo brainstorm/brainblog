@@ -1,18 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2008-09-15T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874890051
-excerpt: null
-layout: post
-modified: '2008-09-15T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2008/09/16/7e-dia-udaipur/
-tags:
-- travel
-title: '7e dia: Udaipur'
----
++++
+title = "7e dia: Udaipur"
+date = 2008-09-15T14:00:00Z
+aliases = ["2008-09-16-7e-dia-udaipur/", "2008/09/16/7e-dia-udaipur/"]
+
+[taxonomies]
+tags = ["travel"]
++++
 
 Un refredat comu m'invita a quedar-me al llit llegint i escribint.
 

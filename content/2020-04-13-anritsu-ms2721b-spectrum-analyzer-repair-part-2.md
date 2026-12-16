@@ -1,17 +1,12 @@
----
-title: Anritsu MS2721B spectrum analyzer repair (part 2)
-author: brainstorm
-date: 2020-04-13
-slug: anritsu-ms2721b-spectrum-analyzer-repair-part-2
-categories: []
-tags:
-  - electronics
-  - reversing
-  - repair
-  - python
-  - radare2
-  - vxhunter
----
++++
+title = "Anritsu MS2721B spectrum analyzer repair (part 2)"
+date = 2020-04-13
+slug = "anritsu-ms2721b-spectrum-analyzer-repair-part-2"
+aliases = ["2020-04-13-anritsu-ms2721b-spectrum-analyzer-repair-part-2/"]
+
+[taxonomies]
+tags = ["electronics", "reversing", "repair", "python", "radare2", "vxhunter"]
++++
 
 Here's an update on [part 1 for the repair work][anritsu_repair_part1] of my (broken) spectrum analyzer. **Great progress and development** happened on the software side, unfortunate **issues on the hardware side** (if you stick up until the end).
 
@@ -23,13 +18,13 @@ In other words, this is my personal electronics repair hobby project and also my
 
 The firmware updates are kindly distributed online [by Anritsu here][anritsu_ms2721b_firmware]. Also having radare2 makes it easy to not needing windows to cut to the chase [(the .CAB file)][cab_file]:
 
-{{ gist(url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a", file="firmware_unpack.txt") }}
+{{ <gist url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a" file="firmware_unpack.txt" /> }}
 
 As I was writing this, someone [fixed `pmj`][pmj_fix] making future scripting and automation of the `pm` subcommand easier... did I mention r2 community is awesome?
 
 So extracting the cab contents, including firmware and modules is straightforward now with `cabextract` command line tool:
 
-{{ gist(url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a", file="usbloader_cabextract.txt") }}
+{{ <gist url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a" file="usbloader_cabextract.txt" /> }}
 
 <!-- # Renesas and SuperH4
 
@@ -46,11 +41,11 @@ After dabbling a bit with RAM dumps ([as mentioned in part 1][anritsu_repair_par
 
 After some discussions, testing and fixing, I introduced Whenze [to radare2 and he ported vxHunter there][vxhunter_radare2]. I could now reliably see all the symbols of the instrument's boot sequence in front of me, the joy :D
 
-{{ tweet(url="https://twitter.com/braincode/status/1181823232912965632") }}
+{{ <tweet url="https://twitter.com/braincode/status/1181823232912965632" /> }}
 
 Here's a typical VxHunter session after cloning [vxhunter][vxhunter]: 
 
-{{ gist(url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a", file="vxhunter_vxworks.txt") }}
+{{ <gist url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a" file="vxhunter_vxworks.txt" /> }}
 
 ## From boot to app code
 
@@ -128,18 +123,18 @@ The last object, `cst_base.out`, is a plain SuperH4 ELF that is easier to examin
 
 Meanwhile, the boot log when logging early on via telnet to the instrument looks like this:
 
-{{ gist(url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a", file="anritsu_bootlog.txt") }}
+{{ <gist url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a" file="anritsu_bootlog.txt" /> }}
 
 # Integrated debugging support
 
 WDB already, which is what we used to dump the memory contents.
 Now we have a debugger accessible via telnet.
 
-{{ gist(url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a", file="anritsu_debug.txt") }}
+{{ <gist url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a" file="anritsu_debug.txt" /> }}
 
 Which even resolves symbols for us, thanks to the "l" (listing) command, as if we were in gdb's `dissassemble` command or `objdump-sh4`:
 
-{{ gist(url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a", file="anritsu_listing.txt") }}
+{{ <gist url="https://gist.github.com/brainstorm/5f5902a8e35b50f6cae322d891169f2a" file="anritsu_listing.txt" /> }}
 
 # Hardware failure setback
 

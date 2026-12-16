@@ -1,15 +1,12 @@
----
-title: Anritsu MS2721B spectrum analyzer
-author: brainstorm
-date: '2019-08-14'
-slug: anritsu-ms2721b-spectrum-analyzer
-categories: []
-tags:
-  - electronics
-  - reversing
-  - repair
-  - python
----
++++
+title = "Anritsu MS2721B spectrum analyzer"
+date = 2019-08-14T00:00:00Z
+slug = "anritsu-ms2721b-spectrum-analyzer"
+aliases = ["2019-08-14-anritsu-ms2721b-spectrum-analyzer-ressucitation/"]
+
+[taxonomies]
+tags = ["electronics", "reversing", "repair", "python"]
++++
 
 # The signal path and the EEVBlog
 
@@ -39,15 +36,15 @@ That being said, there's also an "Emergency recovery" 3-key-pressing mechanism w
 
 The nonstop progress bar symptom is fairly similar to the signal path video. On Shariar's video, SRAM modules are burning hot to the touch due to a possible internal short to ground:
 
-{{< youtube "UPSLgY_-4HE?t=1247" >}}
+{{ <youtube id="UPSLgY_-4HE" start="1247" /> }}
 
 In my case there were some faint water damage marks on the IC so for <$20 I decided to go ahead replaced all the ICs too, just in case. After that, it would be a piece of cake repair, right? Order chips, desolder those and substitute? Wrong!
 
 **After hot air desoldering the SRAM chips, and replacing them with fresh ones**, everything stays the same. My intuition tells me that this is a software issue with possible main (non-static, different chips on board) RAM (system) memory corruption. **The installed memory is 64MB and this thing runs an old version of VxWorks:
 
-{{< highlight shell >}}
+```shell
 VxWorks operating system version "5.5.1" , compiled: "Sep 25 2009, 08:56:03"`
-{{</ highlight >}}
+```
 
 So before replacing those (cheap) RAM chips too:
 
@@ -72,7 +69,7 @@ Pre RAM desoldering I wasn't sure if the loader was having some issues allocatin
 
 Later on I found out a handy command to run a memtest with VxWorks:
 
-{{< highlight shell >}}
+```shell
 -> DoRAMTest
 
 Address Error (Load)
@@ -88,11 +85,11 @@ c3f8d54 _execute +94 : _yyparse ()
 c40b78a _yyparse +5ca: c409a80 ()
 c409b88 _yystart +848: _DoRAMTest ()
 shell restarted.
-{{< / highlight >}}
+```
 
 One of the reasons I was suspecting that the RAM was faulty was related to the active VxWorks process (task) table:
 
-{{< highlight shell "hl_lines=12">}}
+```shell,hl_lines=12
 $ telnet 10.1.1.116
 Trying 10.1.1.116...
 Connected to 10.1.1.116.
@@ -142,7 +139,7 @@ tRootTask  _usrRoot      ff7fe54 103 READY       c43e14c  ff7fb90  1c0001     0
 tDcacheUpd _dcacheUpd    ff4260c 250 READY       c43e14c  ff425a0       0     0
 tUsbKbd    c413020       fbb250c 255 READY       c43e14c  fbb249c       0     0
 value = 0 = 0x0
-{{< / highlight >}}
+```
 
 But I digress a bit here... since the instrument seems to still work, let's not muck around with hardware and switch to software analysis instead?
 
@@ -150,18 +147,18 @@ But I digress a bit here... since the instrument seems to still work, let's not 
 
 A passwordless prompt is all it needs to get inside the instrument:
 
-{{< highlight shell >}}
+```shell
 $ telnet 10.1.1.116
 Trying 10.1.1.116...
 Connected to 10.1.1.116.
 Escape character is '^]'.
 
 ->
-{{< / highlight >}}
+```
 
 Getting in the telnet console early enough I can see the following boot message:
 
-{{< highlight shell >}}
+```shell
 (...)
 got OS version V3.21
 OS match failed: V2.06 != V3.21
@@ -169,13 +166,13 @@ Application running!
 
 
 *** Base Platform Compiled: Sep 23 2016, 10:27:14
-{{< / highlight >}}
+```
 
 ## Dumping symbols via telnet
 
 There is a "lookup address" VxWorks command we can leverage instead to enumerate some symbols:
 
-{{< highlight shell >}}
+```shell
 -> lkAddr 0
 0x0c002000 _usrEntry                 text
 0x0c002040 _sysInit                  text
@@ -189,15 +186,15 @@ There is a "lookup address" VxWorks command we can leverage instead to enumerate
 0x0c0051c0 _mysysInLongString        text
 0x0c005240 _batteryInit              text
 0x0c0052a0 _giBatteryCmd             text
-{{< / highlight >}}
+```
 
 So performing a `lkAddr 0x0c0052a0`, for the last `_giBatteryCmd` row, gives us the next consecutive batch of symbols... writing up a dirty telnet python script to do the rest for us is fairly straightforward:
 
-{{< gist brainstorm  0eca3489bf44c41f6168e7448b81e419 >}}
+{{ <gist url="https://gist.github.com/brainstorm/0eca3489bf44c41f6168e7448b81e419" /> }}
 
 After the resulting list of address/symbol pairs `.csv` has been generated, we can have some fun with some of the so-called VxWorks tasks, interacting with the instrument:
 
-{{< highlight shell >}}
+```shell
 -> _testKbd
 KBD: Setting interrupt level to 14
 
@@ -214,11 +211,11 @@ Row tally == 0
 0x1b
 Collumn tally == 0
 (...)
-{{< / highlight >}}
+```
 
 The voltage rails seem as "broken" as in Shariar's video (via the recovery GUI he finds out):
 
-{{< highlight shell >}}
+```shell
 -> sysSelfTest
 SELFTEST STEP 4
 Failed Temperature selftest (HOT)
@@ -228,7 +225,7 @@ SELFTEST: -5.8 voltage test failed (-21 mv)
 SELFTEST: one or more supply voltages incorrect
 Self Test returning 0x00000810
 value = 2064 = 0x810
-{{< / highlight >}}
+```
 
 **But those failed tests are most probably a software-level artifact since [the onboard Linear Technologies DC-DC converters](https://www.analog.com/media/en/technical-documentation/data-sheets/1765fd.pdf) have simply not activated those voltage rails at this stage in the boot process.** This process of enabling power rails in sequence is conveniently named [power sequencing, usually controlled by PMICs](https://en.wikipedia.org/wiki/Power_management_integrated_circuit).
 
@@ -237,7 +234,7 @@ value = 2064 = 0x810
 
 As warned by experts in the field, binwalk and other semi-automatic tools still don't cut it  with VxWorks blobs (and probably never will) although new tools like [binaryanalysis-ng might hold some promise?][binaryanalysis-ng-vxworks]:
 
-{{< highlight shell >}}
+```shell
 $ docker run -v /tmp:/samples/ -v /tmp/extracted:/samples/extracted cincan/binwalk -C /samples/extracted -e /samples/anritsu.mem
 
 DECIMAL       HEXADECIMAL     DESCRIPTION
@@ -265,13 +262,13 @@ DECIMAL       HEXADECIMAL     DESCRIPTION
 66396536      0x3F52178       XML document, version: ""1."
 66405752      0x3F54578       JPEG image data, JFIF standard 1.01
 66405782      0x3F54596       TIFF image data, little-endian offset of first image directory: 8
-{{< / highlight >}}
+```
 
 
 Good news is that there does not seem to be that much entropy for this in-memory dump, meaning no signs of encrypted sections for this ~10 year old discontinued instrument:
 
 
-{{< highlight shell >}}
+```shell
 $ docker run -v /tmp:/samples/ -v /tmp/extracted:/samples/extracted cincan/binwalk -C /samples/extracted -N -E /samples/anritsu.mem
 
 DECIMAL       HEXADECIMAL     ENTROPY
@@ -283,7 +280,7 @@ DECIMAL       HEXADECIMAL     ENTROPY
 9437184       0x900000        Falling entropy edge (0.436021)
 9535488       0x918000        Falling entropy edge (0.722818)
 60129280      0x3958000       Falling entropy edge (0.823834)
-{{< / highlight >}}
+```
 
 # Next up: Gearing up with Radare2 and SuperH4 decompiler
 

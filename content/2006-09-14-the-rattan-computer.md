@@ -1,17 +1,11 @@
----
-author: brainstorm
-date: '2006-09-13T14:00:00.000000+00:00'
-dsq_thread_id:
-- 2874888930
-excerpt: null
-layout: post
-modified: '2006-09-13T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2006/09/14/the-rattan-computer/
-tags:
-- diy
-- hardware
-title: The rattan computer
----
++++
+title = "The rattan computer"
+date = 2006-09-13T14:00:00Z
+aliases = ["2006-09-14-the-rattan-computer/", "2006/09/14/the-rattan-computer/"]
+
+[taxonomies]
+tags = ["diy", "hardware"]
++++
 
 #### First of all: What is rattan ? 
 

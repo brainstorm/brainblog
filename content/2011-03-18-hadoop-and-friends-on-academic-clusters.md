@@ -1,26 +1,11 @@
----
-author: brainstorm
-categories:
-- Uncategorized
-date: '2011-03-17T13:00:00.000000+00:00'
-dsq_thread_id:
-- 2874889725
-excerpt: null
-layout: post
-modified: '2011-03-17T13:00:00.000000+00:00'
-openid_comments:
-- a:1:{i:0;s:4:"8644";}
-permalink: https://blogs.nopcode.org/brainstorm/2011/03/18/hadoop-and-friends-on-academic-clusters/
-tags:
-- admin
-- KTH
-- software
-- sysadmin
-- university
-- unix
-- virtualization
-title: Hadoop and friends on academic clusters
----
++++
+title = "Hadoop and friends on academic clusters"
+date = 2011-03-17T13:00:00Z
+aliases = ["2011-03-18-hadoop-and-friends-on-academic-clusters/", "2011/03/18/hadoop-and-friends-on-academic-clusters/"]
+
+[taxonomies]
+tags = ["admin", "KTH", "software", "sysadmin", "university", "unix", "virtualization"]
++++
 
 [<img src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2011/03/hadoop.png" alt="" title="hadoop" width="200" height="47" class="alignnone size-full wp-image-426" />][1]
 

@@ -1,16 +1,12 @@
----
-author: brainstorm
-date: '2016-05-31T14:00:00.000000+00:00'
-excerpt: Howto cross-compile for "old" architectures such as ARMv5 with Docker
-layout: post
-modified: '2016-05-31T14:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2016/07/26/cross-compiling-with-docker
-tags:
-- code
-- docker
-- reversing
-title: Cross-compiling binaries for multiple architectures with Docker
----
++++
+title = "Cross-compiling binaries for multiple architectures with Docker"
+date = 2016-05-31T14:00:00Z
+description = "Howto cross-compile for \"old\" architectures such as ARMv5 with Docker"
+aliases = ["2016-06-01-cross-compiling-with-docker/", "2016/07/26/cross-compiling-with-docker/"]
+
+[taxonomies]
+tags = ["code", "docker", "reversing"]
++++
 
 ## Cross compiling toolchains today
 
@@ -52,7 +48,7 @@ Toolchain for the Raspberry Pi, with hard-float.
 So that is [hard-float][hard-float] raspberry pi support by default, which will give me an `Invalid Instruction` exception so I should activate `CT_ARCH_FLOAT_SW`
 in the `.config` and then... **sigh**.
 
-![Dockerize compiling away](https://blogs.nopcode.org/brainstorm/images/2016/06/xcompile_jackie_chan.jpg)
+![Dockerize compiling away](/brainstorm/images/2016/06/xcompile_jackie_chan.jpg)
 
 
 ## Cross compiling toolchains with DockCross

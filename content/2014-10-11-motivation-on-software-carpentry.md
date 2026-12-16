@@ -1,15 +1,9 @@
----
-author: brainstorm
-date: '2014-10-10T13:00:00.000000+00:00'
-excerpt: Assignment from software carpentry on learning and motivation
-image:
-  feature: null
-layout: post
-modified: '2014-10-10T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2014/10/11/motivation_on_software_carpentry
-tags: []
-title: Being (de)motivated while learning
----
++++
+title = "Being (de)motivated while learning"
+date = 2014-10-10T13:00:00Z
+description = "Assignment from software carpentry on learning and motivation"
+aliases = ["2014-10-11-motivation-on-software-carpentry/", "2014/10/11/motivation_on_software_carpentry/"]
++++
 
 # Software carpentry and learning
 

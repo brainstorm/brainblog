@@ -1,19 +1,11 @@
----
-author: brainstorm
-date: '2014-03-03T13:00:00.000000+00:00'
-excerpt: null
-layout: post
-modified: '2014-03-03T13:00:00.000000+00:00'
-permalink: https://blogs.nopcode.org/brainstorm/2014/03/04/opensource-dashboard/
-tags:
-- data science
-- elasticsearch
-- kibana
-- logstash
-- programming
-- sysadmin
-title: 'My take on the ELK stack: best opensource dashboard'
----
++++
+title = "My take on the ELK stack: best opensource dashboard"
+date = 2014-03-03T13:00:00Z
+aliases = ["2014-03-04-opensource-dashboard/", "2014/03/04/opensource-dashboard/"]
+
+[taxonomies]
+tags = ["data science", "elasticsearch", "kibana", "logstash", "programming", "sysadmin"]
++++
 
 A dashboard with pretty plots and numbers about your organization... **It shouldn't be that difficult, right**?
 
@@ -27,7 +19,7 @@ A dashboard with pretty plots and numbers about your organization... **It should
 
 Luckily, ElasticSearch+Logstash+Kibana did came up with a nice stack to solve this problem. Here's my result and **how I solved some integration hiccups**. The resulting beta dashboard, as it is now, looks like this:
 
-[<img src="https://blogs.nopcode.org/brainstorm/wp-content/uploads/2014/03/dataspace_blurred-300x163.png" alt="DataSpace beta operations panel" width="300" height="163" class="aligncenter size-large wp-image-842" />][1]
+[<img src="/brainstorm/wp-content/uploads/2014/03/dataspace_blurred-300x163.png" alt="DataSpace beta operations panel" width="300" height="163" class="aligncenter size-large wp-image-842" />][1]
 
 [Many][2] [many][3] [many][4] [other][5] [blog][6] [posts][7] have addressed this issue, but I would like to share a couple of tweaks I came up with while working on it.
 
@@ -110,7 +102,7 @@ Last but not least, some remaining issues leading to total world domination incl
 2.  **Easily add/include other types of panels in Kibana**, perhaps allowing better or more explicit integration possibilities for D3, [mpld3][26] or [BokehJS][27] with Kibana.
 3.  [Getting UNIQ count for records in ElasticSearch][28] (i.e, count unique number of IPs, users, etc...) which are on the roadmap under [aggregations][29], so they are coming soon :)
 
- [1]: https://blogs.nopcode.org/brainstorm/wp-content/uploads/2014/03/dataspace_blurred.png
+ [1]: /brainstorm/wp-content/uploads/2014/03/dataspace_blurred.png
  [2]: https://blog.trifork.com/2014/01/28/using-logstash-elasticsearch-and-kibana-to-monitor-your-video-card-a-tutorial/
  [3]: https://www.jaddog.org/2014/01/16/openstack-logstash-elasticsearch-kibana/
  [4]: https://nhhagen.wordpress.com/2013/11/28/query-log-analysis-using-logstash-elasticsearch-and-kibana/
