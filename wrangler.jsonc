@@ -2,6 +2,7 @@
 {
   "name": "brainblog",
   "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "blogs.nopcode.org", "custom_domain": true }],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
