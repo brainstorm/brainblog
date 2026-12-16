@@ -1,5 +1,5 @@
 +++
-title = "SSH Stamp gives back: four PRs to Embassy"
+title = "SSH Stamp gives back to Embassy"
 date = 2026-12-16
 description = "Porting SSH Stamp to the WIZnet W6300 ended up fixing and speeding up Embassy's networking and PIO SPI for everyone."
 
@@ -28,10 +28,7 @@ The 2% are the injected frames themselves. Merged!
 
 Following [Dirbaio][dirbaio]'s hints, the root cause turned out to be the RP2040/RP2350 PIO SPI program sampling MISO through the input synchroniser. **[One line bypassing it][pr_7836]** lets the bus run at 25 MHz instead of 8 MHz, taking throughput from 3.5 to 9 Mbit/s. Also merged, thanks!
 
-The remaining two are still open:
-
-* [#7838][pr_7838]: single header write, MAC filter back on and 16 KiB socket buffers on the W6300.
-* [#7839][pr_7839]: read the MAC address back after writing it, so **a too-fast or broken bus fails loudly at init** instead of silently corrupting traffic later.
+Later on PR [#7838][pr_7838] optimised the bus perf futher by refactoring to a single header write and having 16 KiB socket buffers on the W6300.
 
 | Bus setup | SPI clock | Throughput (1472 B echo) | RTT (56 B ping) |
 |---|---:|---:|---:|
@@ -41,7 +38,7 @@ The remaining two are still open:
 
 # Giving back
 
-None of this is SSH Stamp specific: **anyone running a WIZnet chip or PIO SPI on Embassy gets a sturdier link and 2.5x the throughput** for free, with more to come in the next API-breaking release. As soon as the next Embassy release lands I can drop our vendored copy and support the W6300 properly.
+None of this is SSH Stamp specific: **anyone running a WIZnet chip or PIO SPI on Embassy gets a sturdier link and 2.5x the throughput** for free. As soon as the next Embassy release lands I can drop our vendored copy and support the W6300 properly.
 
 [ssh_stamp]: https://github.com/brainstorm/ssh-stamp
 [ssh_stamp_w6300]: https://github.com/brainstorm/ssh-stamp/pull/125
