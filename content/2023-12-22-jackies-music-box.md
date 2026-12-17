@@ -13,7 +13,7 @@ tags = ["musicbox", "repair", "nostalgia", "manufacturing", "computer vision", "
 <img src="/brainstorm/images/2023/12/musicbox-img_3463.jpg" alt="Drum number reference, nowhere to be found" width="400">
 <img src="/brainstorm/images/2023/12/musicbox-img_3471.jpg" alt="The pinned cylinder, standing on its gear" width="400">
 
-Jackie hasn't heard the tunes of her music box since she was a child. There ought to be a way to recover the secret song and the memories it locks inside!
+Jackie hasn't heard the tunes of her music box since its core music box comb broke (unfortunately a common occurence on old music boxes). There ought to be a way to recover the secret song and the memories it locks inside!
 
 # Damage inspection
 
@@ -71,7 +71,7 @@ So, [that is a mystery solved][liederarchiv_vogelhochzeit] my over-tech-invested
 
 # Update (October 2026): ...or shall we?
 
-Turns out the almighty hammer kept nagging me from the toolbox for almost three years. The label tells you the **name** of the song. It does not tell you **Jackie's arrangement** of it: which notes the comb had, what the bass does, whether there's an intro or a coda... and that's exactly what you'd need to cut a replacement comb on that waterjet.
+Turns out the almighty hammer kept nagging me from the toolbox for almost three years. The label tells you the **name** of the song but it does not tell you **Jackie's music box arrangement** of it: which notes the comb had, what the bass does, whether there's an intro or a coda... and that's exactly what you'd need to cut a replacement comb on that waterjet.
 
 So I dusted off the 23 smartphone pictures and wrote [a small Rust program][cylinder_reader] that reads the pins optically and spits out MIDI and WAV files. Here's what happened, including the parts where it went spectacularly wrong.
 
@@ -156,7 +156,7 @@ And here it is. Top: the song as published. Middle and bottom: what the cylinder
 
 ([MIDI file here][musicbox_midi], if you'd like to hear it with a nicer music box patch than my synthesized "plucked steel tooth".)
 
-Since I fitted the comb tuning *using* the song, I owe you some honesty about circular reasoning. Two checks keep it in line:
+Since I fitted the comb tuning *using* the song, I owe you some rigor on my reasoning. Two checks keep it in line:
 
 * **Relabelled melodies**: keep the song's rhythm and repeats, but swap which pitch is which. They fit far worse (22 ± 3 out of 33, none of 95 reaching the real one).
 * **Cross-validation**: fit the comb on one half of the song, then predict the other half without touching anything. 12.5/17 and 10/16 held-out notes hit, against roughly half that for relabelled melodies.
@@ -167,7 +167,7 @@ The pitches of the five bass teeth are an educated guess (the D-major chord tone
 
 For the song's **name**? Nope, the label still wins that one ;)
 
-For **Jackie's version** of it? Yes: the 19-tooth comb tuning above, with its duplicated teeth, is exactly the spec needed to waterjet a replacement comb at CCHS. And that, my over-tech-invested Watson, is the next chapter.
+For **Jackie's version** of it? Yes: the 19-tooth comb tuning above, with its duplicated teeth, is exactly the spec needed to reproduce the song. 
 
 [musicbox_nutshell]: https://youtu.be/COty6_oDEkk
 [overwound]: https://www.ifixit.com/Guide/How+to+Fix+an+Overwound+Music+Box/142844
